@@ -1,2 +1,4 @@
 shot-*.png
 __pycache__/
+tools/_corpus/
+drafts/

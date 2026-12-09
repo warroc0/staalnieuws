@@ -13,6 +13,7 @@
   const searchEl = $("searchInput");
   const refreshBtn = $("refreshBtn");
 
+  const BASE = document.body.dataset.base || "";
   const FETCH_TIMEOUT_MS = 15000;
   const AUTO_REFRESH_MS = 15 * 60 * 1000;
 
@@ -188,12 +189,12 @@
 
   // ---------- loading ----------
   async function loadConfig() {
-    const txt = await fetchWithTimeout("sources.json", 10000);
+    const txt = await fetchWithTimeout(BASE + "sources.json", 10000);
     cfg = JSON.parse(txt);
   }
 
   async function loadSnapshot() {
-    const txt = await fetchWithTimeout("news.json", 10000);
+    const txt = await fetchWithTimeout(BASE + "news.json", 10000);
     const data = JSON.parse(txt);
     return { items: data.items || [], generated_at: data.generated_at };
   }

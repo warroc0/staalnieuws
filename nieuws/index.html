@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laatste nieuws – Staalnieuws</title>
+  <meta name="description" content="Staalnieuws bundelt recent nieuws uit de staalindustrie: staalprijzen, Tata Steel, ArcelorMittal, Aperam, EU en CBAM, schroot en metaaldistributie.">
+  <meta name="theme-color" content="#1f2a37">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2a37'/%3E%3Cpath d='M12 40h40v8H12zM18 28h28v8H18zM24 16h16v8H24z' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-base="../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36"><rect width="64" height="64" rx="12" fill="#f59e0b"/><path d="M12 40h40v8H12zM18 28h28v8H18zM24 16h16v8H24z" fill="#1f2a37"/></svg>
+        </span>
+        <div>
+          <h1>Staalnieuws</h1>
+          <p class="tagline">Nieuws uit de staalindustrie · Nederland en internationaal</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="../" title="Naar De Staalkrant">📰 De Staalkrant</a>
+        <a class="btn" href="../editie/" title="Alle edities">Archief</a>
+        <button id="refreshBtn" class="btn" type="button" title="Nieuws opnieuw ophalen">
+          <span class="btn-icon" aria-hidden="true">⟳</span> Vernieuwen
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar" aria-label="Zoeken en filteren">
+      <label class="search" for="searchInput">
+        <span class="sr-only">Zoeken</span>
+        <input id="searchInput" type="search" placeholder="Zoek in titels, bronnen en teksten…" autocomplete="off">
+      </label>
+      <div id="chips" class="chips" role="group" aria-label="Categorieën"></div>
+      <div class="status-row">
+        <p id="status" class="status" aria-live="polite">Nieuws laden…</p>
+        <p id="count" class="count"></p>
+      </div>
+    </section>
+
+    <section id="news" class="grid" aria-live="polite" aria-busy="true"></section>
+
+    <p id="empty" class="empty" hidden>Geen berichten gevonden voor deze zoekopdracht of dit filter.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Bronnen:</strong> Google Nieuws (zoekopdrachten in het Nederlands en Engels), EUROMETAL, GMK Center, Industrielinqs, MetaalNieuws en Metaal Magazine.
+         Alle berichten linken naar het originele artikel bij de uitgever.</p>
+      <p class="muted">De koppen worden automatisch verzameld uit openbare RSS-feeds. Rechten op de artikelen liggen bij de betreffende uitgevers.</p>
+    </div>
+  </footer>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>

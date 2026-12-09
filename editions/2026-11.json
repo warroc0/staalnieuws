@@ -1,0 +1,494 @@
+{
+ "month": "2026-11",
+ "label": "November 2026",
+ "status": "definitief",
+ "data_through": "2026-11-30",
+ "published": "2026-12-09",
+ "headline": "Hogere energiekosten en minder import duwen Europese staalprijzen omhoog",
+ "standfirst": "Terugblik november 2026: ArcelorMittal verhoogt de coilprijzen, Italiaanse staalbedrijven en ArcelorMittal-walserijen in Duitsland en Polen leggen productie stil, de EU legt antidumpingrechten op koudgewalste coil op en in de Tata Steel-strafzaak vindt de eerste zitting plaats.",
+ "summary": [
+  "De Europese coilmarkt liep in november verder op. Fastmarkets berekende de HRC-index voor Italië op 10 november op €750,31 per ton af fabriek.[[hrc_nov11]] Op 23 november vroegen leveranciers in Noord-Europa €800–820 per ton voor januari-levering, terwijl kopers €775–785 een werkbaar niveau vonden.[[hrc_nov25]] Marktpartijen wijzen op lagere import door de EU-vrijwaring en CBAM, en op hogere energie- en transportkosten, niet op sterkere vraag.[[hrc_nov13]]",
+  "ArcelorMittal verhoogde de basisprijzen voor coil in Europa: HRC naar €840 per ton geleverd in Noord-Europa en €850 in Zuid-Europa. Het bedrijf rekent op hogere energiekosten en een voorzichtig herstel van de vraag, en had het orderboek voor december al gevuld.[[am_raise]] Tegelijk stopte ArcelorMittal volgens marktbronnen langeproductwalserijen in Hamburg en Warschau omdat klanten de nodige prijsverhogingen niet betaalden.[[am_halt]]",
+  "Energie veroorzaakte meer stops. Federacciai meldde dat Italiaanse staalbedrijven productie opschorten of afbouwen door hoge elektriciteits- en gasprijzen.[[federacciai]] In Italië sloot bovendien Acciaierie d’Italia de hete kant van de fabriek in Taranto, nadat de Hof van Cassatie beroepen verwierp.[[adi]]",
+  "Op beleidsgebied legde de Europese Commissie definitieve antidumpingrechten op voor koudgewalste coil uit vijf landen.[[ad_cr]] Het Verenigd Koninkrijk en de EU kondigden aan hun emissiehandelssystemen te koppelen, waarna het VK voorstelde EU-staal vanaf 1 januari 2027 vrij te stellen van zijn eigen CBAM.[[uk_cbam]] In Nederland startte de strafzaak tegen Tata Steel; de eerste zitting toonde dat het Openbaar Ministerie telefoons afluisterde.[[tata_zitting]]"
+ ],
+ "figures": {
+  "title": "Cijfers op een rij",
+  "columns": [
+   "Indicator",
+   "Waarde",
+   "Peildatum",
+   "Ontwikkeling",
+   "Bron"
+  ],
+  "rows": [
+   [
+    "HRC Noord-Europa, gemiddelde kwartaalprijs (Fastmarkets-index, af fabriek)",
+    "Q1: €671,70 · Q2: €695,13 · Q3: €723,87 per ton",
+    "2026",
+    "Stijgend per kwartaal",
+    "[[am_q4]]"
+   ],
+   [
+    "HRC Italië, gemiddelde kwartaalprijs (Fastmarkets-index, af fabriek)",
+    "Q1: €659,86 · Q2: €685,56 · Q3: €713,57 per ton",
+    "2026",
+    "Stijgend per kwartaal",
+    "[[am_q4]]"
+   ],
+   [
+    "HRC Italië, dagindex (af fabriek)",
+    "€750,31 per ton",
+    "10 nov",
+    "+€7,81 t.o.v. een maand eerder",
+    "[[hrc_nov11]]"
+   ],
+   [
+    "ArcelorMittal basisprijs HRC (geleverd)",
+    "Noord: €840 · Zuid: €850 per ton",
+    "23 nov",
+    "Nieuwe verhoging",
+    "[[am_raise]]"
+   ],
+   [
+    "ArcelorMittal basisprijs koudgewalst / verzinkt, Noord-Europa (geleverd)",
+    "€940 / €920 per ton",
+    "23 nov",
+    "Nieuwe verhoging",
+    "[[am_raise]]"
+   ],
+   [
+    "Schroot, Duitsland (bvse)",
+    "−€10 per ton in het noorden",
+    "begin nov",
+    "Daling door hogere energiekosten",
+    "[[scrap_de]]"
+   ],
+   [
+    "IJzererts 62% Fe Qingdao",
+    "$89,2 per ton cfr",
+    "20 nov",
+    "−2% t.o.v. een maand eerder",
+    "[[ore_nov]]"
+   ],
+   [
+    "Wereldwijde staalproductie",
+    "−1,1% t.o.v. oktober 2025",
+    "oktober",
+    "Daling",
+    "[[prod_oct]]"
+   ],
+   [
+    "Duitse staalhandel, verkoop (BDS)",
+    "845.949 ton",
+    "oktober",
+    "−4,2% t.o.v. oktober 2025",
+    "[[bds]]"
+   ]
+  ],
+  "note": "Alle waarden komen uit de genoemde bronartikelen en zijn indicatief. Peildata verschillen per rij."
+ },
+ "sections": [
+  {
+   "id": "marktbeeld",
+   "title": "Marktbeeld & prijzen",
+   "blocks": [
+    {
+     "type": "h3",
+     "text": "Drie kwartalen omhoog"
+    },
+    {
+     "type": "p",
+     "text": "De gemiddelde HRC-prijs in Noord-Europa steeg in 2026 van €671,70 per ton in het eerste kwartaal naar €695,13 in het tweede en €723,87 in het derde. In Italië ging het van €659,86 via €685,56 naar €713,57.[[am_q4]] ArcelorMittal verwacht in zijn derdekwartaalverslag dat de prijzen voor plat en lang staal in Europa in het vierde kwartaal verder stijgen, mede door hogere energiekosten.[[am_q4]]"
+    },
+    {
+     "type": "p",
+     "text": "Producenten in Noord-Europa vroegen volgens Fastmarkets €100–150 per ton meer voor langetermijncontracten voor de eerste helft van 2027, maar zouden naar verwachting niet meer dan de helft daarvan binnenhalen. Jaarcontracten vormen meer dan 25% van de Europese vlakstaalproductie.[[am_q4]]"
+    },
+    {
+     "type": "h3",
+     "text": "Middenin november: fabrieken duwen, afnemers houden vast"
+    },
+    {
+     "type": "p",
+     "text": "Rond 10 november meldde een Italiaanse koper dealniveaus van €750 per ton af fabriek, tegenover onofficiële doelen van €780. Hij verwachtte dat het gat vóór Kerstmis zou sluiten omdat import te krap is.[[hrc_nov11]] Halverwege de maand zaten bedrijven verderop in de keten volgens Eurometal ingeklemd tussen stijgende inkoopkosten en klanten die prijsverhogingen weigeren. De leidende Italiaanse producent vroeg €760–780 per ton, waarbij het lage uiteinde bij decemberlevering hoort.[[hrc_nov13]]"
+    },
+    {
+     "type": "p",
+     "text": "Op 23 november vroeg een leverancier in Noord-Europa €780–800 per ton af fabriek voor de lopende handel en €800–820 voor januari. Een koper noemde €775–785 werkbaar.[[hrc_nov25]]"
+    },
+    {
+     "type": "h3",
+     "text": "ArcelorMittal verhoogt coilprijzen"
+    },
+    {
+     "type": "p",
+     "text": "De nieuwe basisprijzen (geleverd) van ArcelorMittal: HRC €850 per ton in Zuid- en €840 in Noord-Europa, koudgewalst €980 (zuid) en €940 (noord), thermisch verzinkt €940 (zuid) en €920 (noord). Het bedrijf noemt hogere energiekosten en geleidelijk herstel van de vraag als redenen. Koudgewalst blijft schaars.[[am_raise]] Het orderboek voor december was vol en het bedrijf nam bestellingen voor januari aan.[[am_raise]]"
+    },
+    {
+     "type": "h3",
+     "text": "Wereldwijd: overcapaciteit en zwakke vraag"
+    },
+    {
+     "type": "p",
+     "text": "Volgens het OESO-staalcomité komt de wereldwijde overtollige staalcapaciteit eind 2026 boven de 700 miljoen ton uit. In de eerste helft van 2026 daalde de wereldwijde staalvraag met 1,6%.[[oecd]] De wereldwijde staalproductie lag in oktober 1,1% lager dan een jaar eerder.[[prod_oct]]"
+    }
+   ]
+  },
+  {
+   "id": "producenten",
+   "title": "Tata Steel, ArcelorMittal & Aperam",
+   "blocks": [
+    {
+     "type": "h3",
+     "text": "Tata Steel Nederland"
+    },
+    {
+     "type": "p",
+     "text": "Verkennende metingen van VITO in opdracht van Tata Steel laten zien dat het ultrafijnstofniveau rond het terrein op de helft van de dagen door de WHO als ‘hoog’ wordt ingedeeld. Het staalbedrijf bracht de resultaten naar buiten.[[tata_ufp]]"
+    },
+    {
+     "type": "p",
+     "text": "In de strafzaak in Amsterdam bleek bij de eerste zitting dat het Openbaar Ministerie telefoongesprekken afluisterde en heimelijk het bedrijfsnetwerk binnendrong.[[tata_zitting]] De Omgevingsdienst Noordzeekanaalgebied trok de in april opgelegde last onder dwangsom in, omdat de medewerking aan toezicht en controles is verbeterd.[[tata_dwang]]"
+    },
+    {
+     "type": "p",
+     "text": "De Indiase Tata Steel en APL Apollo Tubes voegen hun staalbuizen- en kleurgecoate-staalactiviteiten samen. Beide transacties moeten uiterlijk op 31 maart 2028 zijn afgerond.[[tata_in]]"
+    },
+    {
+     "type": "h3",
+     "text": "ArcelorMittal"
+    },
+    {
+     "type": "p",
+     "text": "ArcelorMittal pauzeerde volgens Kallanish-bronnen de langeproductwalserijen in Hamburg en Warschau en beperkte de productie in Duisburg en Sosnowiec, omdat klanten prijsverhogingen van meer dan €100 per ton voor betere kwaliteiten en circa €100 voor standaardkwaliteiten niet accepteerden.[[am_halt]] ArcelorMittal Belgium zette hoogoven B op 18 november stil voor gepland onderhoud; de duur is niet bekendgemaakt.[[am_bf]]"
+    },
+    {
+     "type": "p",
+     "text": "Voor Duinkerken koos ArcelorMittal Danieli voor een elektrische boogoven van twee miljoen ton per jaar, binnen een decarbonisatieproject van €1,3 miljard dat in 2029 operationeel moet zijn.[[am_dunkirk]]"
+    },
+    {
+     "type": "h3",
+     "text": "Aperam"
+    },
+    {
+     "type": "p",
+     "text": "Op zijn kapitaalmarktdag in Parijs positioneerde Aperam zich als producent van hoogwaardige materialen in plaats van alleen roestvast staal. Topman Sud Sivaji ziet extra opwaarts potentieel voor de Ebitda zodra de energiekostendruk in Europa verdwijnt en de handelsmaatregelen volledig werken.[[aperam]] Beleggen.nl meldt dat Aperam met marktbescherming een verdubbeling van het resultaat schetst.[[aperam_bn]]"
+    }
+   ]
+  },
+  {
+   "id": "eu-cbam",
+   "title": "EU, CBAM & handelsmaatregelen",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "De Europese Commissie legde definitieve antidumpingrechten op voor koudgewalste coil uit India (9,5%), Japan (27,9%), Taiwan (20,7–27%), Turkije (3–7,8%) en Vietnam (16%). Het is het eerste onderzoek waarin de Commissie een bijzondere marktsituatie vaststelde.[[ad_cr]]"
+    },
+    {
+     "type": "p",
+     "text": "In het laatste kwartaal van de lopende quotaperiode (1 oktober–31 december) waren volgens Europese Commissiecijfers de quota voor enkele producten al overschreden of voor meer dan 90% benut. Zo is het FTA-CSQ-quotum van 120.920 ton voor HRC volledig gebruikt.[[quota]]"
+    },
+    {
+     "type": "p",
+     "text": "Het VK en de EU kondigden op 20 november aan hun emissiehandelssystemen te koppelen. HMRC publiceerde op 23 november conceptwetgeving om staal uit de EU, EER en Zwitserland per 1 januari 2027 vrij te stellen van het Britse CBAM.[[uk_cbam]] Het VK maakt de verklaring van het smelt- en gietland voor staalimport bovendien verplicht.[[uk_mp]]"
+    },
+    {
+     "type": "p",
+     "text": "Op de Steel Trade Day van EUROMETAL in Düsseldorf (23–24 november) riepen sprekers om directe bescherming voor staalderivaten en voorkeur voor Europees staal. De Commissie overlegt over het toevoegen van downstreamproducten aan de quota en rondt wetgeving af om CBAM in 2028 uit te breiden. Volgens DM Stahl-directeur Marcus Fix duurt dat te lang en komt het jaren te laat.[[stt_protect]]"
+    }
+   ]
+  },
+  {
+   "id": "schroot",
+   "title": "Schroot & grondstoffen",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Volgens het Duitse bvse daalden de schrootprijzen begin november in Duitsland en Midden- en Zuid-Europa door hogere energiekosten en lagere staalproductie. In Noord-Duitsland ging het meestal om €10 per ton, in omliggende landen om €10–15.[[scrap_de]] De gemiddelde Turkse importprijs voor HMS 1&2 daalde in oktober met $4 per ton.[[scrap_tr]]"
+    },
+    {
+     "type": "p",
+     "text": "In de sector speelt een discussie over exportbeperkingen op EU-schroot. Op de Steel Trade Day wezen deelnemers erop dat Europese staalfabrieken nog niet al het aanbod kunnen opnemen. Voortijdige beperkingen zouden volgens hen de recyclingsector schaden.[[scrap_stt]]"
+    },
+    {
+     "type": "p",
+     "text": "De ertsprijs (62% Fe, Qingdao) stond op 20 november op $89,2 per ton cfr, 2% lager dan een maand eerder. Chinese ertsfutures zakten op 16 november naar een vierjaarslaagterecord op de beurs van Dalian door verslechterende verwachtingen voor de wintervraag.[[ore_nov]] De wereldwijde cokeskolenprijzen daalden begin november.[[coal]]"
+    }
+   ]
+  },
+  {
+   "id": "distributie",
+   "title": "Metaaldistributie & servicecentra",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Duitse staalhandelaren zagen hun verkoop in oktober met 4,2% dalen ten opzichte van een jaar eerder, tot 845.949 ton. De voorraden daalden minder snel (−0,8%, naar 1,83 miljoen ton). De vlakstaalverkoop kwam uit op 492.459 ton.[[bds]]"
+    },
+    {
+     "type": "p",
+     "text": "In de EUROMETAL-enquête van november blijft de bedrijvigheid van Europese staaldistributeurs stabiel en neemt het optimisme over de vraag iets af. De verwachting van stijgende staalprijzen wordt sterker, en distributeurs verwachten hun voorraad aan te vullen.[[dist_survey]]"
+    },
+    {
+     "type": "p",
+     "text": "Frankstahl en Vogten Staal tekenden op 26 november een overeenkomst om MCB International over te nemen, een van de grotere metaaldistributeurs in de Benelux. De overname moet nog worden goedgekeurd door mededingingsautoriteiten.[[mcb]] In Italië keurde de Europese Commissie op 16 november de overname door Arvedi van ArcelorMittal CLN Distribuzione Italia goed. Een koper maakte zich zorgen over Arvedi’s groeiende positie in de regio.[[arvedi]]"
+    }
+   ]
+  },
+  {
+   "id": "kort",
+   "title": "Kort nieuws",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "**Turkije:** bij een zware explosie bij staalbedrijf Habaş in Aliağa kwamen volgens de eerste berichten tien mensen om en raakten vijftien gewond. Een bovenloopkraan viel in een elektrische vlamboogoven.[[habas]]",
+      "**Duitsland:** Mercedes-Benz stopt voorlopig met verdere investeringen in zijn Duitse fabrieken en overweegt sluitingen.[[mercedes]]",
+      "**Duitsland:** thyssenkrupp lanceert opnieuw een aanbesteding voor waterstoflevering aan de groene fabriek in Duisburg.[[tk_h2]]",
+      "**Italië:** Jindal verhoogde zijn bod voor Acciaierie d’Italia.[[jindal]]",
+      "**Zweden:** Stegra moet volgens Bloomberg minstens $2 miljard extra ophalen.[[stegra]]",
+      "**Duitsland:** de ruwstaalproductie lag in oktober 9,6% lager dan een jaar eerder.[[de_prod]]",
+      "**Arbeid:** IG Metall verhoogt de druk voor loonsverhoging voor staalwerkers.[[igm]]"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "hrc_nov11": {
+   "source": "EUROMETAL",
+   "date": "2026-11-11",
+   "title": "European HRC prices firm on reduced imports, higher energy and transport costs",
+   "url": "https://eurometal.net/european-hrc-prices-firm-on-reduced-imports-higher-energy-and-transport-costs/"
+  },
+  "hrc_nov13": {
+   "source": "EUROMETAL",
+   "date": "2026-11-13",
+   "title": "European domestic HRC market squeezed between sluggish end-user demand and mills’ price hike attempts",
+   "url": "https://eurometal.net/european-domestic-hrc-market-squeezed-between-sluggish-end-user-demand-and-mills-price-hike-attempts/"
+  },
+  "hrc_nov25": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "European hot-rolled coil prices rise following mills’ push for higher prices for early 2027 deliveries",
+   "url": "https://eurometal.net/european-hot-rolled-coil-prices-rise-following-mills-push-for-higher-prices-for-early-2027-deliveries/"
+  },
+  "am_q4": {
+   "source": "EUROMETAL",
+   "date": "2026-11-13",
+   "title": "Steel prices in Europe to increase in Q4, outlook stays positive: ArcelorMittal",
+   "url": "https://eurometal.net/steel-prices-in-europe-to-increase-in-q4-outlook-stays-positive-arcelormittal/"
+  },
+  "am_raise": {
+   "source": "GMK Center",
+   "date": "2026-11-23",
+   "title": "ArcelorMittal raises flat steel prices in Europe",
+   "url": "https://gmk.center/en/news/arcelormittal-raises-flat-steel-prices-in-europe/"
+  },
+  "am_halt": {
+   "source": "EUROMETAL",
+   "date": "2026-11-17",
+   "title": "ArcelorMittal halts mills on energy costs, Italians follow",
+   "url": "https://eurometal.net/arcelormittal-halts-mills-on-energy-costs-italians-follow/"
+  },
+  "federacciai": {
+   "source": "GMK Center",
+   "date": "2026-11-11",
+   "title": "Italian steelmakers halt production due to energy costs – Federacciai",
+   "url": "https://gmk.center/en/news/italian-steelmakers-halt-production-due-to-energy-costs-federacciai/"
+  },
+  "adi": {
+   "source": "GMK Center",
+   "date": "2026-11-09",
+   "title": "Acciaierie d’Italia shuts down hot area at its Taranto plant",
+   "url": "https://gmk.center/en/news/acciaierie-d-italia-shuts-down-hot-area-at-its-taranto-plant/"
+  },
+  "ad_cr": {
+   "source": "EUROMETAL",
+   "date": "2026-11-17",
+   "title": "European Commission imposes anti-dumping duties on cold-rolled coil imports from India, Japan, Taiwan, Turkey, Vietnam",
+   "url": "https://eurometal.net/european-commission-imposes-anti-dumping-duties-on-cold-rolled-coil-imports-from-india-japan-taiwan-turkey-vietnam/"
+  },
+  "uk_cbam": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "UK proposes CBAM exemption for EU, EEA, Swiss steel from 1 January 2027",
+   "url": "https://eurometal.net/uk-proposes-cbam-exemption-for-eu-eea-swiss-steel-from-1-january-2027/"
+  },
+  "tata_zitting": {
+   "source": "Industrielinqs",
+   "date": "2026-11-20",
+   "title": "Telefoons getapt en netwerk gehackt in onderzoek naar Tata Steel",
+   "url": "https://www.industrielinqs.nl/staalindustrie/2026/11/telefoons-getapt-en-netwerk-gehackt-in-onderzoek-naar-tata-steel/"
+  },
+  "tata_ufp": {
+   "source": "Industrielinqs",
+   "date": "2026-11-13",
+   "title": "Tata Steel brengt ultrafijnstof rond eigen terrein voor het eerst in kaart",
+   "url": "https://www.industrielinqs.nl/nieuws/2026/11/tata-steel-brengt-ultrafijnstof-rond-eigen-terrein-voor-het-eerst-in-kaart/"
+  },
+  "tata_dwang": {
+   "source": "Industrielinqs",
+   "date": "2026-11-26",
+   "title": "Omgevingsdienst trekt dwangsom Tata Steel in na betere medewerking aan toezicht",
+   "url": "https://www.industrielinqs.nl/staalindustrie/2026/11/omgevingsdienst-trekt-dwangsom-tata-steel-in-na-betere-medewerking-aan-toezicht/"
+  },
+  "tata_in": {
+   "source": "GMK Center",
+   "date": "2026-11-23",
+   "title": "India’s Tata Steel and APL Apollo to consolidate businesses",
+   "url": "https://gmk.center/en/news/india-s-tata-steel-and-apl-apollo-to-consolidate-businesses/"
+  },
+  "am_bf": {
+   "source": "GMK Center",
+   "date": "2026-11-18",
+   "title": "ArcelorMittal Belgium shuts down blast furnace B for scheduled maintenance",
+   "url": "https://gmk.center/en/news/arcelormittal-belgium-shuts-down-blast-furnace-b-for-scheduled-maintenance/"
+  },
+  "am_dunkirk": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "ArcelorMittal selects Danieli for 2 million mt EAF project in Dunkirk",
+   "url": "https://eurometal.net/arcelormittal-selects-danieli-for-2-million-mt-eaf-project-in-dunkirk/"
+  },
+  "aperam": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "Aperam repositions to move beyond stainless",
+   "url": "https://eurometal.net/aperam-repositions-to-move-beyond-stainless/"
+  },
+  "quota": {
+   "source": "EUROMETAL",
+   "date": "2026-11-19",
+   "title": "EU steel import quotas under FTA-CSQ and FTA-Others exhausted for several products",
+   "url": "https://eurometal.net/eu-steel-import-quotas-under-fta-csq-and-fta-others-exhausted-for-several-products/"
+  },
+  "uk_mp": {
+   "source": "EUROMETAL",
+   "date": "2026-11-19",
+   "title": "UK to make declaration of melt and pour country mandatory for steel imports",
+   "url": "https://eurometal.net/uk-to-make-declaration-of-melt-and-pour-country-mandatory-for-steel-imports/"
+  },
+  "stt_protect": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "EU steel needs protection, preference: EUROMETAL’s Steel Trade Day",
+   "url": "https://eurometal.net/eu-steel-needs-protection-preference-eurometals-steel-trade-day/"
+  },
+  "scrap_de": {
+   "source": "GMK Center",
+   "date": "2026-11-11",
+   "title": "Scrap prices in Germany fell by €10/t in early November due to rising energy costs – bvse",
+   "url": "https://gmk.center/en/news/scrap-prices-in-germany-fell-by-e10-t-in-early-november-due-to-rising-energy-costs-bvse/"
+  },
+  "scrap_tr": {
+   "source": "GMK Center",
+   "date": "2026-11-11",
+   "title": "Average HMS 1&2 scrap prices in Turkey fell by $4/t in October",
+   "url": "https://gmk.center/en/news/average-hms-1-2-scrap-prices-in-turkey-fell-by-4-t-in-october/"
+  },
+  "scrap_stt": {
+   "source": "EUROMETAL",
+   "date": "2026-11-25",
+   "title": "EUROMETAL Steel Trade Day 2026: Steel industry questions timing of EU ferrous scrap export curbs",
+   "url": "https://eurometal.net/eurometal-steel-trade-day-2026-steel-industry-questions-timing-of-eu-ferrous-scrap-export-curbs/"
+  },
+  "ore_nov": {
+   "source": "GMK Center",
+   "date": "2026-11-25",
+   "title": "Iron ore futures in China hit a four-year low",
+   "url": "https://gmk.center/en/news/iron-ore-futures-in-china-hit-a-four-year-low/"
+  },
+  "coal": {
+   "source": "GMK Center",
+   "date": "2026-11-12",
+   "title": "Global coking coal prices fall in early November",
+   "url": "https://gmk.center/en/news/global-coking-coal-prices-fall-in-early-november/"
+  },
+  "oecd": {
+   "source": "GMK Center",
+   "date": "2026-11-23",
+   "title": "Global steel overcapacity to exceed 700 million tonnes in 2026 – OECD",
+   "url": "https://gmk.center/en/news/global-steel-overcapacity-to-exceed-700-million-tonnes-in-2026-oecd/"
+  },
+  "prod_oct": {
+   "source": "GMK Center",
+   "date": "2026-11-24",
+   "title": "Global steel production fell by 1.1% y/y in October",
+   "url": "https://gmk.center/en/news/global-steel-production-fell-by-1-1-y-y-in-october/"
+  },
+  "bds": {
+   "source": "EUROMETAL",
+   "date": "2026-11-26",
+   "title": "German steel distributors’ October sales fall faster than stocks",
+   "url": "https://eurometal.net/german-steel-distributors-october-sales-fall-faster-than-stocks/"
+  },
+  "dist_survey": {
+   "source": "EUROMETAL",
+   "date": "2026-11-27",
+   "title": "EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
+   "url": "https://eurometal.net/eu-steel-distribution-price-expectations-strengthen-as-distributors-remain-cautious-about-demand-recovery/"
+  },
+  "mcb": {
+   "source": "EUROMETAL",
+   "date": "2026-11-30",
+   "title": "Frankstahl and Vogten Staal to jointly acquire metals distributor MCB",
+   "url": "https://eurometal.net/frankstahl-and-vogten-staal-to-jointly-acquire-metals-distributor-mcb/"
+  },
+  "arvedi": {
+   "source": "EUROMETAL",
+   "date": "2026-12-02",
+   "title": "Tight supply supports Italian hot-rolled coil prices; Arvedi’s downstream expansion draws attention",
+   "url": "https://eurometal.net/tight-supply-supports-italian-hot-rolled-coil-prices-arvedis-downstream-expansion-draws-attention/"
+  },
+  "habas": {
+   "source": "EUROMETAL",
+   "date": "2026-11-10",
+   "title": "Fatal explosion hits Habas steelworks in Türkiye",
+   "url": "https://eurometal.net/fatal-explosion-hits-habas-steelworks-in-turkiye/"
+  },
+  "mercedes": {
+   "source": "GMK Center",
+   "date": "2026-11-13",
+   "title": "Mercedes-Benz suspends further investment in German plants",
+   "url": "https://gmk.center/en/news/mercedes-benz-suspends-further-investment-in-german-plants/"
+  },
+  "tk_h2": {
+   "source": "GMK Center",
+   "date": "2026-11-24",
+   "title": "Thyssenkrupp relaunches tender for hydrogen supply to green plant in Duisburg",
+   "url": "https://gmk.center/en/news/thyssenkrupp-relaunches-tender-for-hydrogen-supply-to-green-plant-in-duisburg/"
+  },
+  "jindal": {
+   "source": "GMK Center",
+   "date": "2026-11-27",
+   "title": "Jindal raises its bid in the battle to acquire Acciaierie d’Italia",
+   "url": "https://gmk.center/en/news/jindal-raises-its-bid-in-the-battle-to-acquire-acciaierie-d-italia/"
+  },
+  "stegra": {
+   "source": "GMK Center",
+   "date": "2026-11-25",
+   "title": "Stegra needs to raise at least $2 billion in additional funding – Bloomberg",
+   "url": "https://gmk.center/en/news/stegra-needs-to-raise-at-least-2-billion-in-additional-funding-bloomberg/"
+  },
+  "de_prod": {
+   "source": "GMK Center",
+   "date": "2026-11-23",
+   "title": "Germany reduced steel production by 9.6% y/y in October",
+   "url": "https://gmk.center/en/news/germany-reduced-steel-production-by-9-6-y-y-in-october/"
+  },
+  "igm": {
+   "source": "GMK Center",
+   "date": "2026-11-04",
+   "title": "IG Metall steps up pressure for wage increases for steelworkers",
+   "url": "https://gmk.center/en/news/ig-metall-steps-up-pressure-for-wage-increases-for-steelworkers/"
+  },
+  "aperam_bn": {
+   "source": "Beleggen.nl",
+   "date": "2026-11-18",
+   "title": "Aperam schetst verdubbeling resultaat met marktbescherming",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXVsUzJKZE04ZzhJMldNb0FEdXNTbkRxLXpub2pEWmVsV2tKWWhuX0FnT2wyMWJJY3dUNWVDUWVlenA5VmQ4VkN4VjRiVDBUaGxRdE5ZNmx1VVMzM0xtdURrUlpib3hLcWs4TWlWZWE0akU3LVg1UDB6RmhVRGkyOGkxOHczQkFWUDhZVDlWVHhFQkRHZ1FzeFRLdlI4aHRrb0dV?oc=5",
+   "via": "Google Nieuws"
+  }
+ }
+}

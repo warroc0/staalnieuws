@@ -115,3 +115,6 @@ body {
   .header-inner { flex-wrap: wrap; }
   .tagline { font-size: .88rem; }
 }
+
+a.btn { text-decoration: none; display: inline-flex; align-items: center; gap: .35rem; }
+.header-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
