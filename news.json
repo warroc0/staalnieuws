@@ -1,0 +1,1774 @@
+{
+ "generated_at": "2026-12-09T14:18:46Z",
+ "sources": [
+  {
+   "id": "gn-nl-tata",
+   "ok": true,
+   "items": 41,
+   "kept": 29
+  },
+  {
+   "id": "gn-nl-groen",
+   "ok": true,
+   "items": 8,
+   "kept": 6
+  },
+  {
+   "id": "gn-nl-staal",
+   "ok": true,
+   "items": 31,
+   "kept": 14
+  },
+  {
+   "id": "gn-nl-aperam",
+   "ok": true,
+   "items": 29,
+   "kept": 4
+  },
+  {
+   "id": "gn-nl-cbam",
+   "ok": true,
+   "items": 9,
+   "kept": 1
+  },
+  {
+   "id": "gn-en-prices",
+   "ok": true,
+   "items": 54,
+   "kept": 34
+  },
+  {
+   "id": "gn-en-scrap",
+   "ok": true,
+   "items": 38,
+   "kept": 19
+  },
+  {
+   "id": "gn-en-eu",
+   "ok": true,
+   "items": 15,
+   "kept": 14
+  },
+  {
+   "id": "gn-en-arcelor",
+   "ok": true,
+   "items": 57,
+   "kept": 19
+  },
+  {
+   "id": "gn-en-distribution",
+   "ok": true,
+   "items": 14,
+   "kept": 9
+  },
+  {
+   "id": "eurometal",
+   "ok": true,
+   "items": 10,
+   "kept": 4
+  },
+  {
+   "id": "gmk",
+   "ok": true,
+   "items": 45,
+   "kept": 26
+  },
+  {
+   "id": "industrielinqs",
+   "ok": true,
+   "items": 10,
+   "kept": 1
+  },
+  {
+   "id": "metaalnieuws",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "id": "metaalmagazine",
+   "ok": true,
+   "items": 50,
+   "kept": 0
+  }
+ ],
+ "items": [
+  {
+   "title": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea",
+   "link": "https://gmk.center/en/news/japan-imposes-anti-dumping-duties-on-hot-dip-galvanised-steel-from-china-and-south-korea/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-09T14:01:02Z",
+   "snippet": "Japan’s Ministry of Finance has decided to impose final anti-dumping duties on hot-dip galvanised (HDG) steel from South Korea and China. The products covered by the measures fall under customs codes 7210.49, 7212.30, 7225.92 and 7226.99. Producers from South…",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Scrap recyclers challenge government's steel roadmap over R4.9bn impact",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1VSOXZ6U2FXV054ZUJpQUlFSE1oSkd6YXZsNFo1WWladWNwSkdQMUxYQ0lKckE3TzRkbTNHZGI5R0VvRHhhSy1xNHUxR0dIaERxay13NVRYS3ppekJoUFQwbEhEdGFiMGNHWmM3UFNZVGtaQkNGZjhSSGVDVkRPRFBHbVNkY2tCMFgxcHBFeFVPZjVzQ2d5eEk5VERDdzBwN2JnU2M3N3NvcDU5eFhNYWphZTA5eFJiZ3BOM0FLSjFpTk0?oc=5",
+   "source": "IOL",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-09T12:01:33Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "Scrap Recyclers Challenge dtic's Draft 2026 Steel Roadmap, Seek Independent Impact Assessment",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWNBYml3MzFuYVQ3cWdXNUZzYTFvdEtKV2NSN3hpRy04S2VNUTY4R0cyc1A0NjhVNDdwdTFwQ3V4bEM1X2ZCT0Zoa1ZRZkVnS3FCLXdSeUxwdzR2d3luWWttWThRMWFKMVJWMDQ2SkJBM2JjQTBCNHlrOFdtWXMxNlp2TTJPRklTZlItTmRPYmk?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-09T11:48:00Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "M Resources to Be Named Preferred Buyer for Whyalla Steelworks",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEtJWWFIdkFoZHY0NFg2VHloNkI5MmxTdmR1VEpSaTVudUJnUG1KQ1FNNGZONVRKZ0lnSkFXTENCNDFTSTAzUVhiYWQyRklvRTJMRzcxYXpHendDdi1EdHBtU1gwbVpYUzVHM1JJaTdreGtMYzNmMlpEUDBudkRTMDdYSUt2b0FmUHM5Z2dxV1lKQ09pcnBsQmdjQzZOZDJ4TUxWaU05YzFoajQ?oc=5",
+   "source": "IndexBox",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-12-09T11:42:17Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Gerdau Raises US Steel Bar Prices by $40 to $70 a Ton, UBS BB Reports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGV2Q3N4eVlWX0VxOHJVZmVvRTd2czRtT2lkSTJKSmRDa1RCMEhGMHlqcUszaEM1VDllajJEbGRSQUtEZWZhRDBFQ3ZPYldmQkc3Ty01Qk5LSnF3T19GYV9QUVNZQ0ZwWjIxY3JRVkdmcE04bjlKa1htNkNkTkJwSDZKU1pZUURZNmxUNQ?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-09T11:30:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Thyssenkrupp expects better prospects for its steel business thanks to EU market protection",
+   "link": "https://gmk.center/en/news/thyssenkrupp-expects-better-prospects-for-its-steel-business-thanks-to-eu-market-protection/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-09T11:15:31Z",
+   "snippet": "German industrial group Thyssenkrupp AG sees improving prospects for its steel business. CEO Miguel López said this at a conference on the company’s results for the 2025/2026 fiscal year, which ended on September 30, 2026. In particular, he noted that…",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Turkish steel exporters are shifting to new markets",
+   "link": "https://gmk.center/en/news/turkish-steel-exporters-are-shifting-to-new-markets/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-09T10:20:23Z",
+   "snippet": "Turkish steel companies are stepping up their expansion into Africa and South America as trade restrictions in Europe and the US tighten. This was stated by Uğur Dalbeler, Chairman of the Turkish Steel Exporters’ Association (CIB), during a trade delegation…",
+   "categories": []
+  },
+  {
+   "title": "Metin Tayfun İşeri: Regional steel price gaps widen amid rising global protectionism",
+   "link": "https://eurometal.net/metin-tayfun-iseri-regional-steel-price-gaps-widen-amid-rising-global-protectionism/?utm_source=rss&utm_medium=rss&utm_campaign=metin-tayfun-iseri-regional-steel-price-gaps-widen-amid-rising-global-protectionism",
+   "source": "EUROMETAL",
+   "feed": "eurometal",
+   "lang": "en",
+   "date": "2026-12-09T10:15:27Z",
+   "snippet": "At the SteelOrbis “New Horizons in Steel Markets” 21st Annual Conference held on Tuesday, December 8 at the Istanbul Marriott Hotel Asia with more than 450 participants, following the opening speech by SteelOrbis general manager Murat Eryılmaz, Metin Tayfun…",
+   "categories": [
+    "staalprijzen",
+    "eu"
+   ]
+  },
+  {
+   "title": "Thyssenkrupp Steel and tk accelis advance European processing JV plans",
+   "link": "https://eurometal.net/thyssenkrupp-steel-and-tk-accelis-advance-european-processing-jv-plans/?utm_source=rss&utm_medium=rss&utm_campaign=thyssenkrupp-steel-and-tk-accelis-advance-european-processing-jv-plans",
+   "source": "EUROMETAL",
+   "feed": "eurometal",
+   "lang": "en",
+   "date": "2026-12-09T10:02:30Z",
+   "snippet": "German steelmaker Thyssenkrupp Steel Europe and materials distributor tk accelis are progressing a previously agreed joint venture covering their European steel and aluminium processing operations. The transaction expected to close in the first half of 2027…",
+   "categories": [
+    "eu",
+    "distributie"
+   ]
+  },
+  {
+   "title": "India’s steel consumption rises 7.5% in H1 FY27; crude steel output grows 2.9%",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTlE1Z0tNN1NCZ1NqeENDZk4xYy1Zc1hIc1dyQXRodF96NmxkcjlLWjFfUlNSMWcyX3Eyb0xSTVRCQTJsMEhBN1F1UGthRlVDbElwSEFlZko4RzV1REtVOWhNb2NKNnVZb0RMcFlySmZhSDgzSHppQjVVUGlnLUh3VFlLQmtsYW1VeXVja3N0UWl1QUpsZWtjMElkMTIyZmJLdGc?oc=5",
+   "source": "DD News",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-09T08:58:49Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Tata Steel wil half jaar uitstel voor milieueffectrapport Groen Staal Project",
+   "link": "https://www.industrielinqs.nl/staalindustrie/2026/12/tata-steel-wil-half-jaar-uitstel-voor-milieueffectrapport-groen-staal-project/",
+   "source": "Industrielinqs",
+   "feed": "industrielinqs",
+   "lang": "nl",
+   "date": "2026-12-09T08:34:50Z",
+   "snippet": "Tata Steel Nederland wil het milieueffectrapport (MER) voor zijn Groen Staal Project (Heracless) zes maanden later indienen dan gepland. Dat meldt het staalbedrijf in een persbericht. Aanleiding is de onduidelijkheid over de vergunning voor de kooks- en…",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "UK Opens Anti-Dumping Probe Into Coated Steel From Türkiye, India, Vietnam and Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVBZSnlUM25yTXVscnlqSGpuRG5pM3VZMFZPYXZkMW9RMlpRWmVMRGZsUnROZi1iVGh0MFR1LUYtenVXOG5EN2dFYlRmSjMyNVh6QWRMNVB3REp5NVluOUVFX2p2NHNDTmp6WHRnb3pzRExLWUJBb2p4dDY4eFNIYzFUT1o1WExsdGs2WXRkLWVxVTNn?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-09T07:34:00Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "European steel market outlook points to higher prices",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQzJKOVRUX3Z1aVlzZXZrLXA1QTA5VmpZYW1kRkd4ekt0X3dPTFBnMG1qWFpoV0dRZGlnOHd1YkMtQmhjSWJEbGxUeE5XVGItYnhnS2ZFQ2Ywang3Z1IxZ3EtV0VPaEh4YnpyQ0pGNlRYdUFEWEJR?oc=5",
+   "source": "finway.com.ua",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-09T05:49:28Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Ibis Steel will boost economy, business leaders say",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThBNXJ3ZlNGSXl5bDVLV1BLcXNoczVYWDZqaVBjWEt3R1R3Szh2X2hVRU9NUUwzWWttSGowQUI3Qmo3UVJoTmhueVRFYkU1Q2NCWF9wMGM2XzZ1aFhGZVdRX1hBSjhBYk1UNlpsazhxZ2xiendQenpCODRCU3FZdDhYQnQ4RFZ1Z2x1WWlHMEx6eGRUNnRfQmttTVhuV0piZ3JrUXdiYUstOEJx?oc=5",
+   "source": "Trinidad Guardian",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-09T05:46:02Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Oleksandr Kalenkov: «The state must immediately make six urgent decisions to save the iron and steel indus...",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOem1RZEVmSlU5NTFLWE1XYnNFZ2FJT1hBcm1zLVV0VTNHc3dkUUdybE5qcU9LR0ZmbHJuZGFPUTFYUmZ3UW9vakV0ZjV6VFZSXzloY3RWYjhRUUJhQ3BNX1UyRV9Hc1RvV1c4RnNGM1ZCUmd1N0VFQ1VRdUJxc0lLZDItQ0Jmb21KR0o3ZWV2bFJTZkFyQWZCU1BJWjFsTVdJRU5aU202UVNXcERScXpMSmdnMC1JekJmblZiZ1hIX1I2VkVPUU5OZ0c1Y3pvM2xhem4xa2lCTFpIWlds0gHcAUFVX3lxTE56bVFkRWZKVTk1MUtYTVdic0VnYUlPWEFybXMtVXRVM0dzd2RRR3JsTmpxT0tHRmZscm5kYU9RMVhSZndRb29qRXRmNXpUVlJfOWhjdFZiOFFRQmFDcE1fVTJFX0dzVG9XVzhGc0YzVkJSZ3U3RUVDVVF1QnFzSUtkMi1DQmZvbUpHSjdlZXZsUlNmQXJBZkJTUElaMWxNV0lFTlpTbTZRU1dwRFJxekxKZ2cwLUl6QmZuVmJnWEhfUjZWRU9RTk5nRzVjem8zbGF6bjFraUJMWkhaV2w?oc=5",
+   "source": "GMK Center",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-09T05:00:32Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "[SMM Iron Ore] Weaker restocking outlook widens imported iron ore losses to -9.82 yuan/mt",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbnk5dl9tRklURllxQTdwUHJyTXBHa0VTWkNsVWtpQUduMUJHWXhHVTE0MUJ4UUlWMjJXN1hfVXNLOEVId1ZzTEpORFF1LTBKenFOcEczZWZ1UGJueEp0dFNhakRjbUJhRTQtT3NQTFlJUlZwMmJmbnd2RTlYSW5TMGlmQnhjUk5sZ1A0b0FBNWYxNGNkLUROTldzdWtYcFE4QjNLcEtGTU5Kc1ZLbWk4VHFFVkJkcXFLaDA3T0lGUFVTOFRoeks3cUVNNkx6eUk2OTNIdnFtVjVNa2RIRm1fY1FoUE9fdHFnNGY5dE11WElWQ1NyOXc?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-09T03:55:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "India’s Steel Production Rises 2.8% to 113.5 MT in April-November 2026",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUlwU29rVjhKQlNybGhHS2pJM2dDNVdWZjVvYzlMUnVieWhmLXp4UkZlNUZ4ck15emxNSGFHRDdaVVFmX2Y4RjVaOVA5eE9Ib2xJamNhMkFDVlkyUGxMcVVYQXNLZDFUQ3c2cWVmZXlPc2l4RHZ3MlBZNFZoT3ZpNlJYUGQzRWtucnB1YkJEMGdMcXJjeEkyQXU2UWNtNVBYY2hldmhaelVVTnh4eEgwazlsdF9lUUMzeUE?oc=5",
+   "source": "Realty Plus Magazine",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-09T03:53:16Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "CRONIMET, Swiss Steel Group and Horn & Co. to establish German JV for alloy steel scrap procurement",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUU9DVWdYckd3X0dNNHhUUHZnWExwTTZfLWxSNWY0VjdyWV8xVEViTGs5MTJ0YS1hU3h3RTlJb3hmSTd4WmZpaXF2VUZlbXl5cnVTcmlTWkVEMXpzd09OYUpDS3ZJeU1jbXFfZWxLLThyNWZBSGd3Q1hJeDdSYlJfSGkxZlhSeExHY0ZhXzVfcnU5UlVTdE1ZODhDa3FOVkczU3RWcVRlejVKcmVZQVU2QUVvbDZqcGhZTUJRM0tveFF4dkdEWGp0bWJyZkZ0MDRITUNDcVMyLVhtakJaMFdaNzR6NzZWdmV3SC1KN04zUktPazFLaWg2eFpwWk4tSlk?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-09T01:32:00Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "India: Major mills roll over flat steel prices for Dec'26 deliveries",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkVOLXZEeWhEWUpuNXUtY0c3SHVqTmd2d3RBdEJwZTNnbHRpNUJvNE1qaEhZRzh4cVQ1Q0ZXOGN3LXJ3Umt2bDNBU01aajloejB3ZUlQd0dSUU81cWJpdEoyajNNaTctMzM0VURpZ1A3YWpGVVRJd2NGVERWWG9IX21PT0dvTDVGaTZzUFZPWTk4MkVqd1JuR201TW04ZnF1dHUzam1CR1R5aWVxRFF6MkVn?oc=5",
+   "source": "BigMint",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-08T17:37:10Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Thyssenkrupp Plans European Steel JV as Metals Market Consolidation Accelerates",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZXBWUC1wX3YxOVB1aW4xakJUM1hTNzgtQW04Z2tNYzJwdlFiNkpJd1U3MUNQRlBKalF0UkxwQ1hjZTc5RGp0Tzh5Ny1ybjFoc3JqX2lZeEJuVE9kaGpBYjZ6ZDZIa1dRS0luMlc4dXo5UFRWQWloQ1FhSC1QQXJBVlpXU3dBUS1CTkFjRUFnbWtscVVDaTFGXzB0Zk84NTlma3JYNEVheWtLX05RcXU4MHJR?oc=5",
+   "source": "ChemAnalyst",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-08T17:08:33Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "ArcelorMittal and Lloyd's Register Standardise Global Ports",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVV84ODVDS1JyRGQxR1dqdkJSU3FYZjE3ZHI4a0cyZmxLU2k5WTB4aTZHTFlFeEdWb0IxeGx6N08zOFU4bTJFclVaVHgwZEQ3MjRFYUhaLWNrbHZMLTVBbTM0Q09yal9VZkJQWHBDQ2VKaTJhbHZMMjZjOWlsVzF3TWhTQ1NPMmxuVFZXMUpqY3R0SkdRUUt1Nw?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-08T16:34:00Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Tata Steel vraagt extra tijd voor MER Groen Staal Project (Heracless)",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlRHX1QxYTZOeGpOZ3NDc19kalI0cjBiSzdnbll3OXdrUF92VXpuMy1MOGtjbTRISHlsRnN6N1JZQVA5T2hNU2xqUWZVOVh5aWdqZmxybzM4Ukk0a0dOZzZqd2VkQWZ6Zmx6VlRMVFNrUkpIMjdYREdkcTVUdmppRlRvdXNtc2tNeWdTTU1sMldBWnFJMW92cEk5NWpJV0lhWlJnRWZ3?oc=5",
+   "source": "Duurzaam Ondernemen",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-08T14:53:36Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Port blockade and EU quotas have deepened the crisis in Ukraine’s steel industry – Metinvest CEO",
+   "link": "https://gmk.center/en/news/port-blockade-and-eu-quotas-have-deepened-the-crisis-in-ukraine-s-steel-industry-metinvest-ceo/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T14:38:53Z",
+   "snippet": "The blockade of ports and European quotas have pushed Ukraine’s steel industry to the brink of survival, Metinvest Group CEO Yuriy Ryzhenkov said in an interview on Bloomberg TV’s The Pulse. According to him, almost all of the company’s facilities in Ukraine…",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Russian raw materials give Indian and Turkish steelmakers a price advantage in the UK",
+   "link": "https://gmk.center/en/news/russian-raw-materials-give-indian-and-turkish-steelmakers-a-price-advantage-in-the-uk/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T13:33:57Z",
+   "snippet": "Indian and Turkish steel producers are gaining a competitive edge in the UK market by using cheaper Russian raw materials, British steel industry representatives warn, Politico reports. This allows them to cut production costs and offer products at prices…",
+   "categories": []
+  },
+  {
+   "title": "’Het gevaar zit in de pijpleidingen.’ Als Tata Steel vergroent, gaat waterstof door heel Noord-Holland. Waterstof kan gemakkelijk ontsnappen. Wat er dan gebeurt, zien we nu bij de brand op de Maasvlakte",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQSkxMc3NPU0V6YktycENBTXZXdVRpQ2FkTE14azZlWnNKeldBcEkxX1NUWUNvUGpJX1ZNZzhvZk9nbm1PU3N1OFhxcmdobkxhcXREeEZTMlRDdmdhN1pGTlFlZXBKMUhlY1ozbUl1WjBNcmk1QVNPWHFIeE1zcVJnZU5HQmJmc1hrNFI2QWoxODNLYk5qWjBEbllNNWU1SjFTUEw1OXNCdW84ejV0ZGg4TFEwNWtkb2VyTzMzZFpFTE1XOS1FUi1OZkZaUDVkeWhNalNZRk9FSlhNNFNDT2NYd0c4N0dZcDNRZ3VlMzFDY3lwMTluZXloaXF2YjRVSVRHdmVrdmphX2c3RWNtb0tzLXpIOFlnZTdBOXhMSFpDSXhsOFN0UVg4TUpMM2JyNzNsYzdHQUJnTGxCWnpaUFpvYTFNeHNaTVZzbkdLeHVoTW16NVhWQ3VkZE9ZYWdfeDdJRXVJRWxfX1FlZTJmYVkybU5JdVhwdmlVbGc?oc=5",
+   "source": "Noordhollands Dagblad",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-08T12:56:34Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Australia saw iron ore exports fall by 10.4% m/m in November",
+   "link": "https://gmk.center/en/news/australia-saw-iron-ore-exports-fall-by-10-4-m-m-in-november/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T12:54:52Z",
+   "snippet": "In November, Australia reduced its exports of iron ore products by 10.4% m/m and by 1.6% y/y, to 72.4 million tonnes. The decline was driven by lower shipments from Rio Tinto (27.5 million tonnes compared with 31.2 million tonnes in October) and FMG (16.8…",
+   "categories": []
+  },
+  {
+   "title": "China cut steel exports by 1.4% y/y in January-November",
+   "link": "https://gmk.center/en/news/china-cut-steel-exports-by-1-4-y-y-in-january-november/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T11:02:31Z",
+   "snippet": "In 11 months of 2026, China reduced its exports of rolled steel by 1.4% y/y to 106.2 million tonnes. The rate of decline slowed by 0.9 percentage points compared to January-October. This was reported by SteelOrbis, citing data from the General Administration…",
+   "categories": []
+  },
+  {
+   "title": "Europa geeft voorrang aan groen staal en batterijen made in Europe",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LdUp4eW1CTVdrMXA0TmdZNFhDY2N2bmI1MEFoaW5RZl91bU5tQm9Ea3h4eldGWWhhT2Iydkl5UzZSamJhckI1a0dadldRV2QzQkxQX096Z3dlME56X3gyOWV0b0F5cnZtbUlVZVVR?oc=5",
+   "source": "Groen",
+   "feed": "gn-nl-groen",
+   "lang": "nl",
+   "date": "2026-12-08T10:18:23Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "HRC prices in Asian market remain stable",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjRQY3ZJdXNMb1VLTmczLVBrcl9mcUdvSU45V2wxN0IwNGRSNlhHendtVlc0Zm5zLXR3SFp0cXR0Zkp3QnZYcXhGMjdXbXdOV3FmUDBQNno1T3RMQnhYNzg5YTduS0hGMHBCc3RkTXRSb2RKUElYaWZnV1RLdFdidFR3?oc=5",
+   "source": "Yieh Corp.",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-08T10:03:03Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "European Stainless Steel Markets Stay Weak in November",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGkzc3RvaGlydHZpRnJBWnVqaGtCODNIWUxKdVVYemUxVXY4UUN4c0ZEazhoaTZJUTdlcjNzRll6d3VvZHVyUjZoTGlfZk9taHpGZTVkaVdpblppOVZJTEtJM2JKUW84ZzJ5T3B6YWdyVy0zWTRMREFFaHl2Q0NjNEJ5LTRuTGx3bWYxV19R?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-08T09:58:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Bond, ondernemers en werknemers zetten actie op voor Groen Staal",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUw3aGNxM1hCeWFOZW5uamMwSGpCUHktQmtteHpNUXJsMVRIcUVtNGFoWGp0TnpkRmlVRzkwY3NoLTBkaU9NVmFCRzNyRTEySlh6SFc2Z1pWNXBBd243V3dfek1zOEc4dUl6VTliTXM1X1lQT1QzMjJ4OEFwcEllb1A3Uk9aM1Ro?oc=5",
+   "source": "IJmond360",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-08T09:29:55Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Swiss-German joint venture to secure alloy steel scrap supply",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV25BTmhrT0JrWmpZbnU5VjZSZzJJZzd5Y0tMTWQzVC1sb2pIRlpoQjNLMi1KVUlHVjJrY0o1Tkw3QjF6ajd0TEVsNDJNTThIQlRCWjVqV243X1RzbEYyVGs2bE1zNldJZ2tONnAtbjFoZ1FxV0lrVVJQLUlzNTBra2UtOUZfTnBzRlgzUHhWeUxsYi05MGtjQllSQzV0T3k5N2hKZ0U2Qk1TUEE2TWxHaEc2dkRpOGxxZ09XTVN5MExkaXo4?oc=5",
+   "source": "Recycling International",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-08T08:20:50Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "Nucor raised its hot-rolled coil price by $20/t again",
+   "link": "https://gmk.center/en/news/nucor-raised-its-hot-rolled-coil-price-by-20-t-again/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T08:17:51Z",
+   "snippet": "The American steel producer Nucor has once again raised its spot price (CSP) for hot-rolled coil, this time by $20 per short tonne compared with the previous week. This is stated in the company’s letter to customers dated December 7. The new offer level is…",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "SMM Steel | India Domestic Steel Prices Extend Gains As Demand Improves",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEdIc0l2U3V5Ymp3VlFrR2ZuSTROTlNzdDI5V1dCNC15eHM5VW9ZbjYydUQwblFNeWE4dmZBbUFSaG5hSGg1X3NmbUhQaG9vR3huVUFHalNJWWZ5eHk0Z3FFN1FfQU5yVHpaeWoyS3QyTzRTSHZXTWhOdUw3WFczZ2tYcmp1ZnI1QmNfc0VRbWZYaUxGOTRoS1E1MTV0bm1HbVBCVTZLdU81WGFmdU14ODd4OXlEWkZuT1hEVWM5cmlHVGluTFR2eW44NEI3aVp4RlVPVTlqQzZ6SmFZ?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-08T07:31:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "CRONIMET, Swiss Steel Group Form Scrap Joint Venture",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2prWHJfUFRoNFVGTEJuZ3h0aTNfbF84NEVIT1ZzbnljSGxFQ2haRE5VcldwbmRmczJvU1VIVWp5cmkySlFBR005ZVRKV3ZCbENvdGRVUkJRb2t4NGJXVlU1a21YRUEteS1NbE93dTBOYmJlZ2dLOU5yQTNBSGpzWUVqd1Y4dw?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-08T06:53:00Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "IDC investment aims to strengthen steel supply for South Africa",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcm5fWHNBNDJ0MkgyOHhxVzU1S0h0QXpiZUcxdG5mWldaUkYzS3FWSzFoT2Zyakk2TmxySDFDSmxQbEpJLXZMQVhqdV84d3l3MDBzR21Ha0FMd0hVY293YmRDMURkWHhpRE96UlVidDVlcGZkaEVJMmVJX0FaaVRiQjhERU03VmJrQ2kwTkZBaWtYM1V1emNwQUs5X0hSb2hBOWZUODVfUkVKQQ?oc=5",
+   "source": "African Mining Online",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-08T06:52:22Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "ArcelorMittal Nippon Steel Plant foundation laid",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzNG12eUY1azlwR1d0WWlTcWxYZVpiYjhCUExNbUw5Y2pjUFZmRDBrckdRZkFENnNrRG9Zbm5OMHRIYUluTzlsaEtRSU1aVUNiVi16eVMyRUZ6STZ0aG8yU0taRU9UX25ldjY2c3hCZ2RWSVBQcERnc2NrMHFqUQ?oc=5",
+   "source": "Yo Vizag",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-08T06:32:07Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "The Iraqi steel market: a rollback to the past",
+   "link": "https://gmk.center/en/posts/the-iraqi-steel-market-a-rollback-to-the-past/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-08T06:00:21Z",
+   "snippet": "The investment boom in the Iraqi economy came to an end in 2026 due to the conflict in the Persian Gulf. An acute budget deficit forced the government to cut funding for construction projects, the main drivers of steel demand in the country. Market profile…",
+   "categories": []
+  },
+  {
+   "title": "US raw steel production decreases by 0.2 percent - week 49, 2026",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUdOMHY4V3BsbEU1M2o0a1lqdlBmRXZfSktDaXZYVVYyeTZsTkRMX3VUWUZudFZwbGh5Yzl6SGs4eWY0bFJUcDNaWnRHT0p6S1hOS2gwR1hTRTVHVVo2V2hlUFZQTkZKQ29SaGc4bVRRRTZVcVdpWWxidDY1Wlo2TktlTV9OR2s0UTZlY2ZBTHZjZFVMaHFVcXF2UFBKUmpSRGx2WC05NFdHSENNOXNpbHFCaHFvY2FDcnpGTUlZaw?oc=5",
+   "source": "SteelOrbis",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-08T03:12:54Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Mill Steel Co. Acquires Chicago Steel Service Center in Gary",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFNyYmptdks2WnBWS1FHazV2QzM3QnU2dmVVVHNBMVVzYS1EZ2hjZzFCdVlnR0F3RUdkUGl3QzkteXpMSE9hNWpVbWMtVm0wUGw0aVBVck9ua3c0Z1I4LUlscE41dUdUcmNSZTFNWnphVTh4RkY0Z2FwdUZBbEpvUi1LWmVTcmpDUVozdlF0ZEwzdw?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-12-08T00:15:00Z",
+   "snippet": "",
+   "categories": [
+    "distributie"
+   ]
+  },
+  {
+   "title": "South Korean Pipe Exports Rise Despite U.S. Tariffs: Daol Favors SeAH Steel Holdings",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OT3RCQ0F3YjRjQUlnbFkyQTNsVGlJUmp5Y0s0S3VxeEx3N0tGLTRwVm1jejU0VlZoWUZUWjhLV184NHZkMjVNWmJfcXptWWFzaGQ3TFR0OW0?oc=5",
+   "source": "파이낸셜뉴스",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T23:23:04Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Publication of Fastmarkets’ steel scrap No1 busheling, delivered mill Chicago assessment on Monday December 7, 2026",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcGszSXJKQjY1OXBHY2JiQlJMNWpsS1BzajNmdXdtVlRvSFM0dktZN1RBc3FqNnJqcmlzc3hzMFRMWThaMHhlbFMzb191cEJzR2ZKUm10TU01N1BWMFpVUUJJUmtTajZuTHg1a2J0aFV0aFFqZUtTVHVTOWhtOE9PNDZIR2UxTl9kLVB0MWR4eDVfNVFGYmtHOXJuamtHSlFDcU9BN3hWREhGNFJDWGFKZW5SZTc3R0RiS3FfTk5ITVJJcVRrZDZqSWplaDk2MGhGSmdUY1RNX1Z5aFJEWFY1TFh6Vlc?oc=5",
+   "source": "Fastmarkets",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-07T22:25:58Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "Buying Amsa will not fix the South African steel industry",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVdwNUFnZk1wODBZdVFGN3VpQTVpdGVEbW5XRExtN0V0RWY0VW5uVmZtelpNbFR4b1JKeXlPandrSWVLSGJ6bURKSExUSEdQRnk5SHdibTVsVkNaRjRJcGthZ3RJS1VIQ0dPdlJOSlhKTzJVUGhJLTh0Rzd6bjFiaTlLdHU1cFJKR0dWWUVlSS1HNkdrNGRMU1hLcTdIQQ?oc=5",
+   "source": "Financial Mail",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-07T22:05:46Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Nucor Reports Strong Steel Profits Amid Data Center Boom",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVI1ejI4NjhBcEFrMkI4Ym5DU1o2Q21JM0R3d2QtamJ1U0dqWFBDMmNKdTlPbFYya2NJaTBvaG1WQXFvdDQ4VUdZS0pfWEVaQURocjhDLWpYUTJPdUpuLXZNSFllLVBUWFhlUWlud3k1bWxZNFdsTU9OZ1JYT3Z2SXNCWVlVd1lOYTNOeU0xNlV6NDR3eFh5REdIQ0czV0ZyQlBrWNIBpAFBVV95cUxPOVI1ejI4NjhBcEFrMkI4Ym5DU1o2Q21JM0R3d2QtamJ1U0dqWFBDMmNKdTlPbFYya2NJaTBvaG1WQXFvdDQ4VUdZS0pfWEVaQURocjhDLWpYUTJPdUpuLXZNSFllLVBUWFhlUWlud3k1bWxZNFdsTU9OZ1JYT3Z2SXNCWVlVd1lOYTNOeU0xNlV6NDR3eFh5REdIQ0czV0ZyQlBrWA?oc=5",
+   "source": "ConstructConnect News",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T21:27:22Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "US ferrous scrap tags up slightly in December, sources say",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclZ3WkdLTXNmbGxlUmRzNDVQSWdtY29sSlBocU5WWDlCV0EyanYza1dxaTlGcmlkaHBJa1dCNTFpa0FFMENSblJNM3RzZUxZRzJ5UHI2VkJiUkNNTkUzTVQ1aTFtdTVwS0l2MWk4VHVqOFZwY1NQY2YyOHJaZ3RPQ1JXdVZWbUdDVFJDcWk2MHpUUnlzVHg3UzFTU3lNSFpGSVQ5RjF3?oc=5",
+   "source": "Steel Market Update",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-07T20:20:04Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "Survey highlights public support for maintaining European steel production and industrial decarbonisation",
+   "link": "https://eurometal.net/survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation/?utm_source=rss&utm_medium=rss&utm_campaign=survey-highlights-public-support-for-maintaining-european-steel-production-and-industrial-decarbonisation",
+   "source": "EUROMETAL",
+   "feed": "eurometal",
+   "lang": "en",
+   "date": "2026-12-07T17:12:59Z",
+   "snippet": "A new public opinion survey conducted by international market research company Savanta on behalf of Beyond Fossil Fuels highlights strong public support for maintaining steel production in Europe, alongside expectations for the industry’s transition towards…",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "ThyssenKrupp stock: Steel unit explores processing JV",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXpNUEF4dXpOQlhFVWFHU2JtSWtJdkt6UFRQdkhtaC1NNEFDdkU0WmZ5eWNrWlNUMndBVkhoSk9aT0d5Sm13M3NEMlRESjhPcUZhdXY2V01CMFktbFprMkdwZHRYUXpSejg0ODFkeDhMNDVENGpQNFBRSnV5Y0E5RHdYU3dmbnpFdmVjejVfSjRrSDVpTnBvZ0Y2OTJLSlZoZVdNOE45U0lJOXA4YWVDM09SVUxGdw?oc=5",
+   "source": "ad-hoc-news.de",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-07T17:10:32Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "USMCA Rules, EV Shifts Reshape Mexico’s Auto Steel Rankings",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVN1Y3MtXzlYYVc3b2JZakRwOEpzUXZvTXl5b0lQc2lPNVNmODVndjhhTk91MUJYR2d4QUVuYzJHWW9rMXlWUVd2eGhpSFN4RklwdHhGTE5HOW5LQzVjcUxCQTd1MmtrOG1hbldFcURidlkyMUtoblVUWDNIbGJBS0RpQnZQVHNPR1duNklGd29JNjBTcE9OdGxXV3BOX1FyNktJ?oc=5",
+   "source": "Mexico Business News",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-07T16:12:14Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Fuat Tosyalı: Steel unable to enter US and EU markets is turning to Türkiye",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaG1lWV9pTzVVcWNONlB5VmN1Ui05dWpnVWpMcEVhbk96dlYyaVNtNV9va1l6aXdvOGRhcmxHdmZSc1lqVlBDX2cyWDBrb2JHU2preUY4NFJaaVdIRldtNlZpY2dyamhEOV9NQVhLRFJBNjZUVUFtR2g3Wi1FX0cxaGV2YmVwWmQ1RmJRbEpMejR2eUVRSWdlaDF6bzlKeHo4VzhVZk1fODY0LVhiWmwtSw?oc=5",
+   "source": "SteelRadar",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T15:16:49Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "TK Accelis and Thyssenkrupp Steel Europe discuss setting up a joint venture",
+   "link": "https://gmk.center/en/news/tk-accelis-and-thyssenkrupp-steel-europe-discuss-setting-up-a-joint-venture/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-07T14:13:11Z",
+   "snippet": "German materials trader TK Accelis is in talks with Thyssenkrupp Steel Europe on setting up a joint venture for its steel and aluminium processing business in Europe, TK Accelis CEO Ilse Henne said, Reuters reports. According to her, the aim of the talks is…",
+   "categories": []
+  },
+  {
+   "title": "European distributors brace for steel price increases in early 2027",
+   "link": "https://gmk.center/en/news/european-distributors-brace-for-steel-price-increases-in-early-2027/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-07T13:02:24Z",
+   "snippet": "European steel distributors maintain expectations of price increases in the near term despite weakening business activity forecasts. This is according to the results of the November survey conducted by the industry association EUROMETAL. According to the…",
+   "categories": [
+    "staalprijzen",
+    "eu",
+    "distributie"
+   ]
+  },
+  {
+   "title": "India increased steel consumption by 7.6% y/y in April-November",
+   "link": "https://gmk.center/en/news/india-increased-steel-consumption-by-7-6-y-y-in-april-november/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-07T11:58:07Z",
+   "snippet": "Finished steel consumption in India in the eight months of fiscal year 2026/2027 (April-November) increased by 7.6% y/y, to 113.4 million tonnes. This was reported by The Economic Times, citing data from the country’s Ministry of Steel. Domestic demand grew…",
+   "categories": []
+  },
+  {
+   "title": "Krakatau POSCO Holds Steel Output as EU Shipments Fall",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcjJMT2YwMDRWYTdESVJ3aDBtanpXYmxWM3NZN1lEUFVPVzhqWjZzUm1Ic1lpMC0zU1FJeFhBVHFlem9vcjdIM3RiREVJWXlrRU5JNFlRVW55TDVYQWJidTlLZmVhSEZ6d1BOUmlpY0lqNl93X3NZb2F6bS1qWVItMUpxS013QQ?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-07T11:46:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "European local steel plate market mostly stable on slow trading activity; slab prices slightly up",
+   "link": "https://eurometal.net/european-local-steel-plate-market-mostly-stable-on-slow-trading-activity-slab-prices-slightly-up/?utm_source=rss&utm_medium=rss&utm_campaign=european-local-steel-plate-market-mostly-stable-on-slow-trading-activity-slab-prices-slightly-up",
+   "source": "EUROMETAL",
+   "feed": "eurometal",
+   "lang": "en",
+   "date": "2026-12-07T11:42:19Z",
+   "snippet": "Local steel plate prices in Italy remained stable in the week to Thursday December 3 and narrowed upward slightly in Northern Europe, but activity was slow, sources told Fastmarkets. Italy In Italy, trading activity was quiet during the week, while all…",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "tk accelis, Thyssenkrupp Steel Europe negotiate JV with 40% stake for Steel Europe",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT01Ka1VFUlg2X3F3azJVS0QyR3RiWnBFUEFZSjBSbkVld1hMUWtaUWlkTl9NUkxheUdPelU0a2hpX3ZOTF96d3VlU2hxdkc5SUFRQTBpMHJ5dHFUMnRqVy1nakFpRXhWVE4wUTNSY29wX1NERFpLZFhyRHpxdm96Q1dtZlhwcDdyd2lpazVwQTUxWG9wLTJtbUdEYzdHN0Jvc1lvY0txRldpN3AyUlBOOUpMTjN1UThuMWxPcDNycEpkQ3QycG1Hd3dPajUxSnFsUzhzdUVyRUNrOS1kLXEwa0x5bXk3NG1odnc?oc=5",
+   "source": "IndexBox",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-07T10:30:46Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Vale bets on ore quality and logistics flexibility",
+   "link": "https://gmk.center/en/news/vale-bets-on-ore-quality-and-logistics-flexibility/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-07T10:14:11Z",
+   "snippet": "The global iron ore market is increasingly divided into premium raw materials that improve the efficiency of steel plants and materials that create additional costs for steelmakers. This is stated in a press release by Brazilian mining company Vale, citing…",
+   "categories": []
+  },
+  {
+   "title": "Feralpi Group suspends production during peak electricity price hours",
+   "link": "https://gmk.center/en/news/feralpi-group-suspends-production-during-peak-electricity-price-hours/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-07T09:40:01Z",
+   "snippet": "Italian rebar producer Feralpi Group is optimising its production processes by suspending operations at its plants during the hours of the highest electricity prices. This was announced by the company’s Chairman of the Board Giuseppe Pasini, Teleborsa…",
+   "categories": []
+  },
+  {
+   "title": "SMM Steel | Turkish import HRC rises USD 8/tonne; prices set to range-trade as buyers resist",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVDN0SDNDVWpHRjZEWkVRczFLWVVUWVprM0d3Zk91dmlTTmJnWFlaWXhkV0U3dkpmTkl1UWt4R003SDRiNFF1UmttdTdqY0I2RWY2UFZfR3pRODlMTXBDUVphNWxUWVF5dUlkRWpHQXFMcU5pMW1hdnhnT2FCX29icjR1NEZaLVUyaTJSRzQweGVNQ3FaeE5uR284NjN4SnVUeDJfbDg5Z0JsWEdEdjlsVzNieEtjODRnRER4T2FBV0IzQzBZaW1fUXNaQ3pfRkY1bG5iT05uY0hjbGJGMVh3dDdIbGZDU1A2blBDbjBxd1VwTmVTLVE?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T09:30:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Russian missile strike on ArcelorMittal plant in Kryvyi Rih kills two and injures four",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTNaelJHbkRWQmdSeDhpcENvOHZIWHhIVXIxcy1TNDI4VkVlSmVrbTk2NlZ1Tnd1YnVEQlQtZWVQOWxaNzJLdnJHWUhITDFDNXNvVUZFZy1CS3pteXpVbExKa1hIWFJkem1tSlB0WEEyYjJBdVo2eU1QcEIwWmptSmxtYXFWREZmZzVDNkxBNW9jV0ZPN21teUx2WmR0YktRWFN2UWQtalVEYm5nUVQxVFpFOFRxMWx4b1c0Y0RNMzZESUw3TmpQM2lGUHU4ZWpmdnfSAdcBQVVfeXFMUGVBeEhXOG5oX3JxV29Wb21rY2MtcTU4bzZ2Z2VWSGFwWVNHSS0yN0ZSYzVzRVNldzljNzZxZENKQTFvMm1CZTlpSW1FbEprM09LLW0wUWcxUWt2c21NekswNGtlcWU2U3FSQ0R6VGFyYTFkZWtnUXd0YzEybHlFRWY5d085N0szWVRIbUZhaXZYQ050S2FyTl9qLW1ZT0ZHQ3FzcWFUc1l4T1NfajlpN2MtV1pVNkItaENvWU1NR0ZOclRGNHJQNlNCZjBQWEI5bVRNeWRMS3c?oc=5",
+   "source": "Ukrinform",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-07T09:08:53Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Taiwan's Feng Hsin keeps rebar, scrap, section steel prices unchanged this week",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQam55ZnVHeVBNSHpiTWUybGxKYUdpR0lTRndFcGJwTjE0dXNvc0R3QkxhYjJSeEt1T0l3VHBpUU5rUkE3RjRJWkRsekpXLWlWV1pNNXlJc0ttYUphVGh4N3pZcjZuWmx1dVI0dk5HeU9zSXhGWHhhZF8xX2RvcEFYWVhlams1dDZaS1ItcXJuaDRfS3hOMXZibG9aQnRKLVFFNG5nTFRmVWlmcnRI?oc=5",
+   "source": "Yieh Corp.",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T08:33:53Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen",
+    "schroot"
+   ]
+  },
+  {
+   "title": "tk accelis in talks to form JV for European steel processing, CEO says",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0Njckx1Y3VwU0hLOFpuVFVINGdRQ0UtbmdybHZyUHBGTUE1ekZaeVRGRlFhelA2QkxsMWpOc1NqN0RIVUQ5WWdMME93Y05NREJHOWpTZ1JlamJtN2NmLUV6Z3ZhdHEzZ21pdmtSTWVvaTVlN2VYbnNSS2h2U2NLWHc2SGhPbWRIOHJWWkFZcTFGbEpHQTRnakNub1VmZUstYXhYRnVpZw?oc=5",
+   "source": "Reuters",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-07T08:30:35Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "SMM Steel | India Domestic Steel Prices Rebound Across Markets",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTJwdVhrY2FaQnVRb2lWMFJtRU9HMzluTkJaaXVSSU9SQ1BzUndJVDBvTm5tS3I5c2M5UXlWUE8tX2Q3Y1EtR28waTd4cS1idGhybzFXSndEQVFwT1FJQy1YZV9MVkVUb2Fna25nYkxnVnIzcjcxN1VNV0NuUERGd3V1a0lIOHFBU1AtQk9jNVhzR3UxUUdBdE5UMTdyZXl3T3VNR3ZuLTVlTHg2czE2amJzWE0wQnI3UmprZUlCQkdCYVNzaFBycVpydWxyajVwdlhHQQ?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T08:18:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "European Steel Plants Shut Due to High Energy Costs",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHlzYUFyd3Z4ZzM5cEpNUWRDQTIwVnVfdl9CQmtFV2t5c3pNd3BlZVNGN25nOXlIbWFLQ29BdEtSdnZrYkR3VkJaU1hLZnRWZ3B6NG91TTlKZFp1czkyTG90alhFSzd5WTFpMXlfOUlldzN3b0trN0ZYVXZyaERmckR6SlZLeTNfTFRxQTVTaTNTRWdPZ3dEcWk3MGgxQWVmSDBTaXNB?oc=5",
+   "source": "Industrial Info Resources",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-07T07:15:17Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Nomura stays bullish on steel stocks despite falling domestic prices, retains ‘Buy’ on Tata Steel, JSW...",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN3MzUkx0UzU5SVgxV1ZldU5rN0pCbDJ6NV9HNnJzWDBOd0ZtSHpPWF84Qkd2b1BoTWlybzlaLXNCdEhKUmg1SXJhZ0VsdWxETGZuQUZuM19JMXFnbFMyUkFaUUNDUnZxSUFPQWZBODJXQzVBTjNEcUR2SldjWGF5d0VFUjF3SnVPQ1FTN21vMkt2T0hTa1dkcVZyN3l4QTF5cDZnMHVSby12OUFydkM2UVFkMzcxdUNocWFGRUs3RVpJLS1zc1FQNGZVWXZjLTFQMlFNRDB2bXhFVFdFSWg3amh4Zl9jdzBHbm9PT0pmTUtFWENJSmZYcVdHQS1YclROZ2l5SFB6MjEyUmVibEJoR25ERdIBmAJBVV95cUxOMmtRMWFPWWQ4UUtKX19rMlRsYnRUX254cHM4Rkt3VWZ1MTFLcHliTVVVaGN6cnhfTldfRHY4azVnTlJRTHp3U092STBrSDdnYnpkQ2ZNTzFUOUNQMThoalY2bHRGakpZbzhGeGMwUEJZRWtDSTRINUtmc2V3VDVvMEtlZjlWVlJ5WXROUzU5RjkzZllWVm5wQ0Z0WXNZTjQ1NXhiVFh2VjFhODVqUGxBLXRLakZQa3NJVWFDZjNBRmQ4N284RW1CdzAxYmNpMzZ4bzgtb2JmRGpWNEhhbHE2NlVBVFp5RU9kZFdJZXhLMjdRTXl2Yll3dXVmNlhkaVdnbkp0a2hSb0xRaHJsWGg2Qms4VHhmeGp5?oc=5",
+   "source": "Moneycontrol.com",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-07T05:16:36Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "CSIR-CRRI wins ET Infra Leadership Award 2026 for steel slag road technology",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbnkwd1dUMVBwd2hPSy1yaDRqUGRUOVVNQmh2Y3V5d3lFOURpaGxORmktbzdKdWVpVkk4VnBVNVNucEtkblNraGd0RS1oYjBqNE43MlZkeHhhMnc0THRaR1NFVmJfelRZUUpYaTVtYWZfVWxCdDRYcDZpdGI4QnVUYjNGRFJqelNIQ2tCdmlGN2VFQ3JtZ3hOSFNHdXQ5SmttRTYxQ3dVcXY0Tk1tSXV4bGF4SE9lMXRoUkhydWFiVE1EbXRWUmJFN2FVT1FsY25YaXNjUzdjV2ItRkhmcVhneHhwcm40cG0t0gHoAUFVX3lxTFBueTB3V1QxUHB3aE9LLXJoNGpQZFQ5VU1CaHZjdXl3eUU5RGlobE5GaS1vN0p1ZWlWSThWcFU1U25wS2RuU2toZ3RFLWhiMGo0TjcyVmR4eGEydzRMdFpHU0VWYl96VFlRSlhpNW1hZl9VbEJ0NFhwNml0YjhCdVRiM0ZEUmp6U0hDa0J2aUY3ZUVDcm1neE5IU0d1dDlKa21FNjFDd1VxdjROTW1JdXhsYXhIT2UxdGhSSHJ1YWJUTURtdFZSYkU3YVVPUWxjblhpc2NTN2NXYi1GSGZxWGd4eHBybjRwbS0?oc=5",
+   "source": "ET Infra",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-06T13:29:24Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "’Rooie Roel’ Berghuis knokt voor ’groene’ staalindustrie in de IJmond – maar hoe haalbaar is dat? ’Het mag geen subsidiefuik worden’",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSmhDcnY4eGtadFoxalpjbHFnR1VIbUdwNzUzZjVwNTdNQ2tnU3YwajVkQXBDTEx4OEVqSzN0WUlUV0lidlpPalB5eVIxQ1lxX2NaYWxlaTdqYXdYS2xtTlhBb3djTUVDeXFWc1R1N0hOV3FhUmRsU3NWdkFfU3ZUbnJfYmFTUEdaWUpvRHpoQk5VX19sS3VlQ0FETkdlWWtQXzB6VnFYbElHaWYtTGZ3cUU2YV9XZTk4d1ZMazM4aEtvWVNJSUFTNGsyOENlTlo5eHV3UzJaX2l2WnJOZmVFZGZpc0FMZHdlS1pQZnJLSmo2VEhxX1AwM1FVcmg4aWkwQnllalRsT29RNTJnQVZGM29GLXIwUQ?oc=5",
+   "source": "Noordhollands Dagblad",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-06T13:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "India: NCDEX steel scrap futures trade at 3.3% premium to spot in first two trading days",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGp0R2I0Vng0YWw5dnNBY0FYdk9IdXRTMFJvaFNGamlvZlhIazV3VmVQYWEtaTRmXzJnRU5aZTl6akFHcURnekVrd29XVEsyMXg2MDFBa3FLVFVDMTEyOG1lUnA3Z1ZDbHQ1QUhmVG81QUxib0ZzZnoxcjRXVUNzbFhsOHRfaHIxakVqdWFCTnl0MktVaDhabnd5bUo1a3RMSERveC14R0VrTW5sZWhTZ0FNeVE4OGd3dWRCemt1VnpnSnUxa2V4VjN6OEI?oc=5",
+   "source": "BigMint",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-05T18:36:59Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "India's steel consumption rises 7.6% in Apr-Nov, imports jump 33.3% as production grows: Steel ministry",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLU5yX2JSQjhab3RMRTRoT3lYNW1xRERRWlotci1PQUg1bTZsQ1Nra0UwYWVDMXYtaTJNdXRucV9kOGc4dHpmaE85SmoyTFlQSi0zTjhubkVwUEU1Ym9wVHF5RDRpZnlKT2xqVVR2WWs5ck05ZXlKRG9vT1htbnRJek5YWHlXNzY5YUFvRFhjQjlCNTJVWGhTQnRaNmNsa25LLXc0Z21YY2IxYjVFZmkzb2ZEMkdCSUFkZVFPZHdoYkpqazQtRDJiVmY0NkVfQlVnenoycWdJQTVCLU5ZWndFVEFRc2dMZm9DRjh6cHU2enh5TVVBeFBNU0RObjVFODh3aVFLYnBWY1FHRVFjQ1FJ0gGUAkFVX3lxTE1NaDJrNkxhY1lTd1otOC1mNGVZTDFuNFVyQXpQWWtyZWt6MkhEWW94U0c1MFVyVXFkcFdQdHBYWmZpWG53ZWlsNFRUeVVqbGM3NmRXelR3eDhkSGgwZ2RwSjRuakxSOTBfMlI3dl8zdzBydENoWndFNGxONk9yVDFHRWdTU05EQXg0Z1hRNmd2ZEZvbEktdlc1NGxVTVZMWWs0a3NsRDVsNFc5XzEwWUFhZ1A4Nm9SeVVHYTZSbXl1cEFtSjZyQm5jMHR4QjBGWlNYRG80M01MMEJBVklWVkNteUVUeVNPbGE5WXJpR3BTRURPM0ZSckxDNGpHdU1vSTg3OTdlNUFZa2tqbW1hVHNZc01vdg?oc=5",
+   "source": "The Economic Times",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-05T14:47:11Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "India's steel demand rises 7.6% in April-November, imports surge 33.3%: Steel Ministry",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVS1aSUtKRnpZcUNfWk1PRlRRQlNZWlhDdHZKZ3NURGFPMkQxeVp3cE9ETllGTkhKVjQ2ZndtcUVQeWlTd0RBUkp6MUNQaVdRbFBudkNxTUE1X0E0eGl5RFk1b21BbnpmNFhIYk52eXJ5M2V3YUtUUTZhVmVQalZBaEpIMnFSU3JGby1YY2VqY0phVGlPVTlLR3NXVkVNRVZqWGd4NExkWXlPZ2M0anlRYlUxTTRDaE9LMmN1MVEtZWsxUGhvWTIybHI1c1hqQUFOVk9r0gHTAUFVX3lxTFBVLVpJS0pGellxQ19aTU9GVFFCU1laWEN0dkpnc1REYU8yRDF5WndwT0ROWUZOSEpWNDZmd21xRVB5aVN3REFSSnoxQ1BpV1FsUG52Q3FNQTVfQTR4aXlEWTVvbUFuemY0WEhiTnZ5cnkzZXdhS1RRNmFWZVBqVkFoSkgycVJTckZvLVhjZWpjSmFUaU9VOUtHc1dWRU1FVmpYZ3g0TGRZeU9nYzRqeVFiVTFNNENoT0syY3UxUS1lazFQaG9ZMjJscjVzWGpBQU5WT2s?oc=5",
+   "source": "ANI News",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-05T14:23:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "IJmond-bewoners mogen strafdossier Tata Steel inzien",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzFEMUVBbjYzcmZZTG9iWjVyY3ZiczFPNzJfWEVJckQ5Sjl5VWp6djVfNmZya1doNFRYbWplQlp2UThfTjJuQTkwZF9WeElMQU44dDFLNXJkLUtTNXhFSEphQkFhZHFjTzR2bGYyREFnamg0Z1I5cWJEMnVZSUpfOFZiUjFNOWNBVkw1aWkxczhNWkMw?oc=5",
+   "source": "IJmuidensdagblad.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-05T08:33:26Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "ArcelorMittal gets nearly R3 billion state lifeline",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjY5eFlvWU50bW1rRXZPMWkyOXQydGdITFpfb196alNPOWh2UVVVODMtUWduMUVrdWt1eUNrZnhfci1hTmxVSHE5eFZVWnFJc1ZETmtKZmVFeU1FUXhYMi1CbmJvVlA4YTVFNlpuQjJEWFRmYWVzbjg2RmYzUFE3Y2NCLUlMT09PT1M1eGNTREctS2M?oc=5",
+   "source": "The South African",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-05T08:32:08Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Rechter: omwonenden Tata Steel slachtoffer in strafzaak om illegale luchtvervuiling",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVTc5cWV5VUtWdzZuT2VWMVFfbUU5ZEh2cE9qOE41TDYzYkUxbXVsLUZKM0ItMkoyZmk4MHVZZktXUktqS09QdDRDQVIzYjhpY3FIMWo4R3AzTE9qLTB3WEJEaHNPNGJ4Z1RfcjdUeXNJTzRIaUlRbFhwM2lub3owemNxS1NkanNpUFNWaXZUUm0yZkhMSk0wR1pfaWxsRnNQMHEzazk1NjFZRHpzcDlwdWVXdlpjRDlSclJuUkVfZE11WTRLSVhXZ1RER1RoUQ?oc=5",
+   "source": "De Telegraaf",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-04T23:15:52Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "China Steel Corporation swings to operating profit in Jan-Oct 2026 amid higher steel sales",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTBZRTFQNGZjNS1sVW1ObjJJdU85QWFkeHRlMHZBbzF6WWpId1NOOVFsMk5mbElJZ0YydmFocXhuenFyVUxIWEpMc1cwZDlZRkpNRWNQQUdBOHNfQV9BTGZMQkxFa24wN043TTlLbl9NcDdNM3hOaEFiS0F2Z1F4WTRWTWo0cE1lNEZKNnNweEtTZDJpM1hFNWdZa05ZcW1WZURYVlFMWXh0RXB0N1p5UFYxbjR6UUZMcDBrRmdiUHhwbk0?oc=5",
+   "source": "megaproject.com",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-04T22:11:17Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "ArcelorMittal Patent For Steel Coating Method Axed",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGdNeUVPUzN1bHNld1J5dXViaEJjVDR1MGt1VzJuZXhieldfcGhzSkhTWnNRZnZyZ0M3SzBNMW1SV0QtZlRudGVMUy1GNkJ1UHR3VzhJWEJseHJjaUlqOC1EN2tQOW9tQktmVV8xVGRjQ2pvZ2hQSDFVaTBrX3NUVGpmWjVIZFljMVJZaEtNemIyU2pU0gFWQVVfeXFMTk43aDFqOFdHZTRaS3dCZmlzUEpBVFJNaEpsV2t4NWtBd1h3STN5dTdYMmxhZXhMc3VYdDRWb0hwcHRJZlpfMXZfUVhNS3BBRXBidEprYkE?oc=5",
+   "source": "Law360",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-04T19:07:21Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Rising steel prices may boost margins and earnings of domestic steelmakers",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ2VPSS0yTnZOYmZadWg0aEdDX011MDkweW16QkFFWHNrckhuNDdBUk5jUFdWaGs0U1p1ZEI5c3RRQjRldlRsMUlTdTVXcERINy0zQXJwTFBXbUQ1SU1uRmN1OE0zZ2tTT2d6OWN0NlNCeXhtdDhPX2Z0SXpUY1ZjbExwbllpc3hVT2dScGJUMnF0WW1Ra3N1WGMyS3FUcmt3QzFPTlB3alNtVzFjZElfM3ZUWml3MW8tUjdidnZDdGhhNVpXV2x2STVuaEV1NHIxblJZNG9iYlfSAd4BQVVfeXFMTTlzZFowTkhidlpENy00c09HRUlFR3J6OW53c1ppYzg3aTVJRFRDWE5VeG8yLTVfOFgzTExmQnU1YzYzZlZvaGtmSGZnZjE2WmlUUVFhRWhQVVFoWHV0WjhqSHlpQ3NGeVFOTVZEa1BYYlN2Wkd0TnBUOWFZanU0TzlIZjctLUlSVlFWUXVQVGZVbWl6WC03SzR3cGVqQVBSLWJudVY5b21DWGpHems3bmhsV21GNFZOZnV2RW16YURKUG9rLWZzN2R1ZUtiV0VFYks4TXVhNkM4NHRSTm9B?oc=5",
+   "source": "Business Standard",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T18:02:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "New $11.7M steel distribution facility coming to Muscle Shoals",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeW52Sy1XWWs0bTFKSDJ5UDJ4N3U3Uk80aDlUNVVpMDY3MHJVUGFicHhFdDZMcjgzam9hQUI0UE4zVnpWcHd6NXpnQVRIUS1fUURQT1BvSDV3bFM3aHg3RDB4aC1XTG1RSUxDT0UyaDNMbER2UE9UUWpKbEJMWXFneUFXY19kdlgtTFo1MXMzWQ?oc=5",
+   "source": "Hville Blast",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-12-04T16:56:00Z",
+   "snippet": "",
+   "categories": [
+    "distributie"
+   ]
+  },
+  {
+   "title": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlIyUS1xdXVuTkdhQXg3RDRGM055LTN2Qlo0UzA5NEZaeU4tQTk2NVI1NWVYRVpWVktpdElYYkZxMFhaUDcwNjl6cHdURXdYSVRrdDBtSTdWSEtMclRaUVVQNzdKYXhLNkc0SmR3?oc=5",
+   "source": "Latin Times",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-04T16:12:39Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "ArcelorMittal to get R3 billion cash injection from IDC",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWlhrR3k4d1AzSVU5LVBDWXRJS1JwcXNsVmFUb0xvUjh0ZHVONmtBRmpwUnZXbDNleGcwcnFfMXFDRmRONVN1S0s0YWFMNkxFSnNjWmlVdFNDVVg0SmZncndFa3Z4Sm1lU0ZkdnZjTjlpVDBSNkhGZ09STVdrbHRKR2JodnNrM3I4djdySktpTi1BRi1a?oc=5",
+   "source": "SABC News",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-04T15:31:32Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Ukraine increased steel consumption by 5.4% in 2025 – Worldsteel",
+   "link": "https://gmk.center/en/news/ukraine-increased-steel-consumption-by-5-4-in-2025-worldsteel/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-04T14:11:38Z",
+   "snippet": "In 2025, Ukraine increased its apparent steel use in crude steel equivalent by 5.4% y/y – to 4.67 million tonnes from 4.423 million tonnes in 2024. These figures are provided in the Steel Statistical Yearbook 2026, published by the Worldsteel association…",
+   "categories": []
+  },
+  {
+   "title": "In Wijk aan Zee dwarrelde eerder grafiet van de staalfabriek op straat, en er zitten zware metalen in",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGFXTmlpa0E5YlRjdHEyUlVpd0QtQnFYb3Rxa25RTWhqZHBlQ2QyT0dma0pvZkQyMkJ6VkFaNXNNaDdSWmpTZE40N2tpLXZPNFJDRUE1cE1FLUZfa2tJLWo0MnhZNlpvUGRRUkwwdzc1OFdvenZZaWNIcEFrLVlZMnktQ2NxeS1hWjN5T01XRk1QVzc4eVUtRFBhVDY0R3pRcUd0SWs3Rk1YNm1LT0JPUk1QcEdxc3ZnUGZIZlFxRE5tYmFC?oc=5",
+   "source": "Duurzaamnieuws",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-04T14:03:09Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Aangevers strafzaak Tata Steel krijgen volledig strafdossier",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXNsQ0Y3T2l5Wi1WcjJjVjRMb09JU2hwZ2JlSkxMeVJNZHRiRnZlaXJZLTJSOExMQVNJZFJkOHJrSWNJZEpiTDl4Q2pSZVZsMS1ScFlvNlZ6YlBDSmpHalg4eGVpZzR0enAxdXZqeHVmUFRZRFZ3M2RRamNTVW40eXdldHBwUU02NktTZm9oLXpham1XSDBZbno0Y1k?oc=5",
+   "source": "Het Financieele Dagblad",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-04T12:33:45Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Nordic Iron expands ore supply agreement with Cargill to 3 million tonnes per year",
+   "link": "https://gmk.center/en/news/nordic-iron-expands-ore-supply-agreement-with-cargill-to-3-million-tonnes-per-year/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-04T11:27:56Z",
+   "snippet": "Swedish mining company Nordic Iron Ore has signed an amendment to its existing offtake agreement with international trader Cargill, which provides for an increase in potential annual supplies of high-grade iron ore concentrate to 3 million tonnes. This was…",
+   "categories": []
+  },
+  {
+   "title": "Onderzoek Tata Steel Nederland: CO₂-uitstoot autocarrosserie kan met helft omlaag",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEF1RV9mSnQzSTFfeWg0dzhHeDZxTzJ2ZUE5VUliLVJBUzVtQkVraU8yX2dfUmpYZGhGckxfVU0zS2lPc01TUDZYSlJGM1ZlRHdwc1BWSDFfd0lGWjRwcnBueE8wQjRMa1d3NFZDTVVORFNRSnhydzVaQUx6Wm9XSm42NTFXY3FqcU5kb29MY2ctQ3Q3dnFqVDBiNnluRWFqR1QxeG80RkRtdnlBQjhqUF9IUnF3UVdBTEtURmQ2bWtEUQ?oc=5",
+   "source": "Duurzaam Ondernemen",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-04T11:08:09Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "European flat steel prices hold near €800 per tonne; Danieli may join Jindal’s ADI bid",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVzA1UEhFV2JwU0M5NHlwTlBwelBYclVYNnJkNlZXYnpwcUxtbkhvZ2hqb01vaTZDUkFRR0FTbW5LMlE2Vm1xY19jSlN4U09JRlVrSDZtdmlOcjU3SkFEMFZRckNXRUFjYmZKbnVFWU5aZmdxQ01kakhKdVZKTE1YVV9hQVFfMHkyOU1ZYUlfaDRfNVNqY1VXMXpSNU9zcDJBQVJnR0R6cEtjdDYycWw1aVVSYTRsMFY1YlctemJ4OEpJelg0VmpNM3E5RVBkeEV6bDNPWXZVcFczbnF1RFkxMnZn0gHiAUFVX3lxTE5XMDVQSEVXYnBTQzk0eXBOUHB6UFhyVVg2cmQ2VldienBxTG1uSG9naGpvTW9pNkNSQVFHQVNtbksyUTZWbXFjX2NKU3hTT0lGVWtINm12aU5yNTdKQUQwVlFyQ1dFQWNiZkpudUVZTlpmZ3FDTWRqSEp1VkpMTVhVX2FBUV8weTI5TVlhSV9oNF81U2pjVVcxelI1T3NwMkFBUmdHRHpwS2N0NjJxbDVpVVJhNGwwVjViVy16Yng4Skl6WDRWak0zcTlFUGR4RXpsM09ZdlVwVzNucXVEWTEydmc?oc=5",
+   "source": "Металлургпром",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T10:37:55Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Global pig iron production fell by 2% y/y in January–October",
+   "link": "https://gmk.center/en/news/global-pig-iron-production-fell-by-2-y-y-in-january-october/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-04T10:07:45Z",
+   "snippet": "Global pig iron production in January–October 2026 fell by 1.95% year-on-year – to 1.02 billion tonnes. Meanwhile, output outside China remained virtually unchanged from last year at around 334.6 million tonnes. This is evidenced by data from the World Steel…",
+   "categories": []
+  },
+  {
+   "title": "Taiwan's China Steel Keeps Most January 2027 and Q1 Prices Flat, Raises Auto-Grade Coil by NT$500 and Hot-Rolled by NT$300",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UemYwNm9zN05ZOWxteVZzOVNRT3o4by1Db1RiOGtZTUJ6aFVRZVU2b2k3b25mWUlsX1pEUUgtWmgtTG85WG93cUNJbmJQTkd0Nzhib3NHeGtlWkoyV3BJd1RxUno4eURYSjdTa0hjeUlkMDIyMHc?oc=5",
+   "source": "BigGo Finance",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T10:05:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Steel shines, aluminium struggles: What is happening in the metal market?",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOUF5dEpEYUYza0dhWnlVR3FoNFRhdlFpVUxJdWRpcng3QlU3NG5vS1BuUHFrWmN2djNhT3p0U1g3ekt6OTJoajlsT3lRcGN1TjdUdGlUaThOSmV0WW9lUWVCMUc0aWliYkFieW9yVWhZLWg4N1NpMkx1TE5Rb1BIUHEwZGRTSldUMWpEVE9hQ21YWVItVm95WnlDcVpQSWlXRGJpZG8zR3lqc2xvQlpYMFY4Qjh6NTZKN0tCZjdhSWMySWRhcHBQNVAtOF9MMkJRNTI4eEhtWkV0angwWDBlSDRsVVRENW9kVnVnNdIB8gFBVV95cUxOV2lTS0N5d3lmZ0JyeEpUcVRQNmFFYjdQMEhMQ1pBYUN2cVNIOEs5bGV0Nm9jR2pjTU9VaWVaamtmNXM1TVFKM1lvLVpja1lGWUFLTnZLbnJyZVJxWnkwcWRCYlFtVFo5ZlVOTVd5bHZtaGRlRmVmMWFvWDdzQy1jcXJraGhjT3JuZkVPanp6RDE1QVpXakFEV1dvTWg3RTVYNk02X1p3RzdtdUVLVEdyRFJIWnQ5aGhvZmZrel9FWm1sUnVUY05jRzFyeUlMWTZaR1hwOFNJSEFjeGtVdUxNaXJoLW5qcGI4MDFBdzJGejdaQQ?oc=5",
+   "source": "The Times of India",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T10:02:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "[SMM Steel] Thailand steel industry fears electricity price hike from January 2027",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOanNEQ19VZTZKMmtFdF91T0lWMzh5QlN2Vm16Q3oxbUhOcURvaGJ2cm45ekxDNHBwZEN2RDZRNU1qQm5KVG5nSEdDa0NPd2tSS2tyOElYY213aUxUZFd4dDgzQjdhNlAxMENwMFJVVkltQjhtVnE1UlFYa0praTI1WlJMd1BJMlhkSmZvYlZhdnhCMjU4TXpENlBaTlYtbk9XTksybEZqYlA4QnJLN29BMm50Vks0d21WSndPQVdzcjZjSjdrTlV6aG15ZjBTd004RGw1Q0JoSEZSSXFKZHFNRDBnWjVvMVh2VWg2Y2ZXSQ?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T09:08:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Korean Shipbuilders Profit as Steel Costs Squeeze Margins",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUswMkhyWUxPTjY1UTZ0UDlrYVgtQzJCN0Z5NEhON1JtNjMxcjUwZ2lXTHpJQm5iNEdxRHI4LTlHQlROWkgzZV8tRVh1eHo4RDVOTmhlemUxTXR4TVYxRF91NE52Q3U3SmdQY3ZWekV1QXd3bmhZUEFadkZ2M1Q4LXQ3NHFiYWM4ZlZyX3ozVXoycnQ4MWFTT0tR?oc=5",
+   "source": "Wisevoter",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T08:20:16Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Indian Steel Outpaces Aluminium as HRC Prices Rise 13%",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmJ6QUtrTU1IR1J3eXdXNHI1SWEyekpwMmtyOGRPV1BpQzdKYzQzOE1iYXpkWDB4b3NCTGZaakxjaHBiaURMYnFQemhhSjgzXzlRUEtaenVwWFRQYldjWWdINFpxSVR6Y3RMcWYwdlRtYnVNdEVDYlNvVUFXQmpHY0l0ZGhtaWhLSGtTN0R3?oc=5",
+   "source": "KalingaTV",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T07:46:56Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Rising steel costs, cheaper Chinese ships rock Korea's shipbuilding industry",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWlCT2tndGtGNjRPQ0lZQS1jQzhNOHJSMmN1N1JOSWJZUjdVZEdzX0RLbmdxdXA0VTYzMjBsdmw1RWpBZTNKdFpqLWhsVmM5M0RSV2N5LW9CajMwRXBxUXdYTkV4QUZfOTU3SS14b0dxcGNXVFY4OGJ3UFAzd0tySkhxYVZFRWR1X01zeXpNRzFWeVJPOE9FeDlpT3NQLXA3SFZzeHNjMkNTNGh4TEpKM2VUZE9WM3lNaEFpblF2ZnpRQjQzSlE?oc=5",
+   "source": "Korea JoongAng Daily",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T07:32:52Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "[SMM India Domestic Market Weekly Review] India Domestic Steel Prices Stay Weak; Sponge Iron Edges Up",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3h1dnY2Uk9Tell1TFMzSmhjSm14R1JVU09JdWU1Tm5oUUZJVTA1WEJ6RnBCNXV0UnVfOGVRUWRtakFTazljeG9oalV6RVZTZjVwRi02OHlUclNTOHZvMEpRN252Wk9DSzh5NGNEa0RYSmNtbHBJVHJNQ01hQUthX2Myd1d3TDVvZGttTzRORDFFZTNmMl9mZ3hyMTBjQ2N5NTNGYVJZN3JtZUtPNzMzWktDUER6dFBMeGpwbHNybFBkd3dkT2QzZUVrM2RVTWdFbVYtS1RKVFhUeUNvd3M3U3hmWEt1bzUzbkZ2Yzl0Z1F2TThabVVGdE5BY01nYjIzMG9j?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-04T07:20:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Tata Steel heeft belangrijk wapen gevonden tegen concurrentie van goedkope Chinese elektrische auto’s: ’De CO",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZV9hZ1V1RG9YeWl5eEpNUk5SeXhjU29jNmpGOHN1NzEyNzk3bWtsY0RVQVVhX1RUVmZZUGFManBiTk00Y3dsVXlFd19waXlaNkVYOE9obFNlSUtHTU0tRV9ORVRSNmJyNHBTS3BLRkVtbVlHYnFaWWx2cVBnMndTanRPVWtTekxiNjdKQzkxQW1PNWFxYkh4el9FU2ZITVhWUmRETTRxMVFkV3lKLTR2RVhMRDJMcmRoRkUtdnB2elBlLUt3M2V1T2hHZEJDZGpGUS14RjZoOFNKcXczdE9oWUJ0a0MwQXpVdWhXU0p3Z05BR3hYVDR5MEFHTUFSQm9jd3I5NG4tRXoteUVWM2ZhdTczaTFEZmpNUXB0dXFIOA?oc=5",
+   "source": "De Telegraaf",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-04T05:50:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Recyclers demand forensic audit as ferrous scrap export market stays shut",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFVuQWpPVmdmY0hvVk93T0FtcWF0YmtZclQ4OHctak9QNk1jaDNvMlBDRm5yVWlwQk5jMHYybWxoYkc0SVE1eG9XSEJMTVlFaFJMNlNpWmpRWGtoVEw4VVFQNV8wTnViM2twYlN1Q0NmWWpYWVJyZlZOTzVDYUhVbDVtV09SZWl6a1FZbUZlMmsyUWFleHczamRvMmZBdw?oc=5",
+   "source": "novanews.co.za",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-04T03:15:00Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "German steelmakers welcome CBAM extension but call for swift solution for EU steel exports",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3dmOGZkWG5ULTFHZUsyM0NUVnU0VmtNZzZSMl9ieU51ck8ybDZZS2dvWnI4MUZYbTMtcEJVbDVfak1qNTdWUkNnWGhEWGk4amk5dE1vTWhfNkpPWlFtMGNMRXN1Wm9ac21wckJrckpISHpJbUNMUFJwNGNzY0JHdGZtMmpyVzdYaUpZUHptWGpYSXk2NGpaSDM2NTU0cFhnLVNhM0xhbzl1bUthMTRtRnhqclplNGV5S3ZjZVlnaWt1SHM?oc=5",
+   "source": "megaproject.com",
+   "feed": "gn-en-eu",
+   "lang": "en",
+   "date": "2026-12-03T20:14:40Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Top Industrial Carbon Capture Companies in 2027: Steel, Chemical and Refinery Decarbonization Projects",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRXg1VUxxckV1OEFFeDNFNGhUdVV2bUwydXV2azdHQVVSMFppUUY0MjkzbENTRTVnWlFjNWJiSVVUbEVpREVhMjdVOXdDMHc5MWdCYkdMN3ZKRFRDOHp1dWR0VGJYSkhWZkJTYTZDUTB6R2pnc0JkT0d6bVlfWWxhblcxUE1URUFWckpoQ1AyYTNJR3pnNno1WFJkbTdFWmFyU1BYRlFGank1VGdCazNHeHRQejJmeVB3OU5qQk52VVgzLUZycGpKOFhBSlRpUjc0RWJmVHNVLWJGZ0JiVHFwY0xGcw?oc=5",
+   "source": "GreentechLead",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-03T17:33:07Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Tata Steel ‘verstopt’ afboeking op IJmuiden",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEh4LUVNNTlwemRBc3JSdjhRQy1Pa3FuNE1kRTROSDBocEh3bHNvc1g5dUlncHVnZ1FhRWxvZUJocG5pdzA0N3RFU2NTZld6ZUh0aEQ0d2pfTXJFYjFUdVV1b2x6RUtoY1pubU9kNmxMMHY5RUFLUkFZRFU5Y0NxX3FyRFBKU184SWc?oc=5",
+   "source": "Het Financieele Dagblad",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-03T15:00:02Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "NCDEX launches steel scrap futures for price risk management",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ydTl6a3dUc2FIempwem9odkNKTl81SFM2V3l4VERFSWx3c1RxanBYUTZab1p6ZFlsaDJGRkVPYzRqREdhZTRpM1VDSmYtZzFfYWxYNWtzQW9oSFMzb1JIUTBDTHNQU0FqUWJJeVNoYWdzNU41MUZsczFB?oc=5",
+   "source": "Urban Acres",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-03T14:14:25Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "UK launches anti-dumping investigation into coated steel from four countries",
+   "link": "https://gmk.center/en/news/uk-launches-anti-dumping-investigation-into-coated-steel-from-four-countries/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T13:23:17Z",
+   "snippet": "The UK Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into imports of certain coated steel products from India, Taiwan, Turkey, and Vietnam. This was reported by the agency. The decision to initiate the investigation was based on…",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Steel For Homes Just Got Cheaper: JSW, Tata Steel Slash TMT Rates",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV29VcXF1bEt6V0s1QlJhSEs0NnU2cllxNXg2bWRaNlJBVnhfeTh1T1NLMlNGU2dURG4tRzBQTGlzd3N5UUlKQ0xNZTIzUDBRNDA3ajh1Tk81QUVYOWtiT2YxTWJHdnlpcm9sUGJrVU14OEw5blFGdElNM2RMMnlNbjNMODRmT1AycUo5U1oyOGU1ZkRkNlU1aFlmV2lXTEk1MnhRRWRQSXlITVVn0gG0AUFVX3lxTFBtNFF2b3c5enJCYnJJR3ZXMVFVMjhjN0IybmY4OVdZZHF5TFh4cTNQcUJzN25idUxmQ3Iza2Y2M3I0U2lscjlyUmRQcThBOUpsUENKcnpWNTdya2xQY3FubmliZUNFWHpOYlRYWE01bEgtdTdHS3V4aUNmaUpkNkZ3dVdZY0xoVUZSZkljeTd0THJuUnJlNk83dUFXanJrWmxDOVNWZF9zUFlUT0pmSGJ0QVd3ag?oc=5",
+   "source": "NDTV Profit",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-03T12:00:38Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Steel Dynamics (NASDAQ:STLD) Lifts Profits on Record Shipments and Higher Steel Prices",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb3Zpd3gxaFdBS05sSE1BTzZaNTFEWnN5VS1ic1l4U19nUjF2RUhIb0s4VW1lRkpYTG1CTzRNSmthOGVCSGFXVHV1Yk5hdHJnSWZDRmNVVVI1ZmNsUHctaGNjNWZNSkl6c05ReVBvbDFHRGptbmV0czBFbkpIZ2NfcTR5eHlKMFZxQ1FRcElHbnp0cE02MzA3a2xDN0FpQlpjM1FhM2l2cGxzVFFFUW05clZPaVE1cF9lNnVObmhwRzVTYU9DazMySzVvU1JHUXB4?oc=5",
+   "source": "Kalkine Media",
+   "feed": "gn-en-prices",
+   "lang": "en",
+   "date": "2026-12-03T11:38:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Ministry of Economy presents results of study on raw material supply for the iron and steel industry",
+   "link": "https://gmk.center/en/news/ministry-of-economy-presents-results-of-study-on-raw-material-supply-for-the-iron-and-steel-industry/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T11:30:23Z",
+   "snippet": "The Ministry of Economy, Environment and Agriculture of Ukraine hosted a meeting of the Scientific Platform, attended by more than 50 scientists, government officials and industry experts, where the results of a study on the supply of raw materials to the…",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "Carlyle acquires German steel components manufacturer Stahlkontor",
+   "link": "https://gmk.center/en/news/carlyle-acquires-german-steel-components-manufacturer-stahlkontor/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T10:26:13Z",
+   "snippet": "Global investment firm Carlyle has announced the acquisition of Stahlkontor, an independent Tier 1 supplier to the European defense and aviation sectors. This was reported by Kallanish. Founded in 1961 and headquartered in the German city of Hagen…",
+   "categories": []
+  },
+  {
+   "title": "Czech ISMM Group acquires 70% stake in metals distributor CS STEEL Holding",
+   "link": "https://gmk.center/en/news/czech-ismm-group-acquires-70-stake-in-metals-distributor-cs-steel-holding/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T09:52:20Z",
+   "snippet": "Czech industrial group ISMM Group has acquired a 70% stake in CS STEEL Holding a.s., expanding its operations in metals distribution, precision machining and engineering production. The company announced this in a statement. The deal was announced on November…",
+   "categories": [
+    "distributie"
+   ]
+  },
+  {
+   "title": "ArcelorMittal Belgium to Keep Lineas Rail Services Through the End of 2028",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdzc3R3WlZhTDVFeDgwR1ZYUWw0TDQzNVNtQlJvVUpjb3QxMVFqUkdDWFEtNjhaSF9uZUJEUHJnX0NId25SUzlmTGg1TXBPUHBNbzJWWjVibjg4TERiTFZXWDhwejh2MExpX0w3REdpcFAzVEVZWXhCZnB5cnExUXo3c0hEU05vZ3YtTlRvbUNYWG9ESlQwblFuSzdEUnpCWTFVaFZVOWllb25Vb3FBaHFoeXBhMzdWSEN0VXg5eFE1YmZh0gHWAUFVX3lxTE53bTJZSjhPbEowTTd3WDdkc0J2aXRMLVgwVVVVS3RsdW9qLWxpemJkSjNDY2theThfZGwwdFRFckN6N1RuU3VHeG9tdDlxQTZwV09OQk1qcTdacHBiRzc0YlA1RHhwVkVRWWJEWE9KdUg5YzlBcW1tQUZxZTVhSzNjeXlaUFlYai1zSFc1NThyZE1NNkZRbHJSeXdfcm1BS2dNeWp1VmVvbHh5MU9RSW9LdWVIMlNxbkF0TzF5blVkM0dsNXo1ZnFiTXpBTHB2Y2JvU1NKY0E?oc=5",
+   "source": "Металлургпром",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-03T09:41:40Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "ArcelorMittal Belgium extends rail freight agreement",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdmSHZrZnNRYXk2b2FTQVhHTTkyT3ZPQmdJU3kwMm9FN2VKYkVkcFlCSm1YdEEzRUpsSXJiY3lxU01UM092Y3l1RlhBZFdYemU4LUNZOFNxdDFqRUhOTnVXaUlvUDNEOHE0U2RHQjdJa21TY3NOOGs4SGFNS3p5RQ?oc=5",
+   "source": "EUROMETAL",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-03T08:26:47Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "ArcelorMittal Selects Danieli to Supply 2-Million-Tonne EAF for $1.4 Billion Dunkirk Project",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMmwxeWlBVW04bnNVcmV3RGIwTUJVMmEwSTFpQUdKczRkSzRYdHdIYnI4Nm5mTU43NHFjY0pjZ25ROUxiT3c1dnBmMjlVM3RsYXpPem1UTnJVeWdVa09ZVUVuTlpGTDY0c2JydUJqM0VuVWJvdHVnZGtHVTE1QzE1ekZRMUVwS01EU3V2QnVVVldPS2g2SGdNQUE4Nl8tWE95V0xWb204WUtjVFA1STdtZWtYY0l3YTU1SUQ0blByVzBZc0Jr?oc=5",
+   "source": "megaproject.com",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-03T06:05:58Z",
+   "snippet": "",
+   "categories": [
+    "arcelormittal"
+   ]
+  },
+  {
+   "title": "Prices for square billets in Turkey rose by $18/t in November",
+   "link": "https://gmk.center/en/news/prices-for-square-billets-in-turkey-rose-by-18-t-in-november/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T06:00:48Z",
+   "snippet": "Sentiment in the global square billet market shifted from uncertainty to cautious optimism during November. At the start of the month, market participants were disoriented by the absence of a single trend, but by the end of November the overall background had…",
+   "categories": []
+  },
+  {
+   "title": "EU HRC Mills Strengthen Pricing Power amid Limited Supply Alternatives, — WSD",
+   "link": "https://gmk.center/en/news/eu-hrc-mills-strengthen-pricing-power-amid-limited-supply-alternatives/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-03T06:00:30Z",
+   "snippet": "Stay ahead of shifting European steel market trends with World Steel Dynamics’ EU Steel Dynamics Service—your definitive intelligence platform delivering a rolling six-quarter outlook on flat-rolled pricing, end-use sector demand (automotive, construction…",
+   "categories": [
+    "staalprijzen",
+    "eu"
+   ]
+  },
+  {
+   "title": "Tenaris Announces US$580 Million Investment to Expand Bay City Steel Pipe Facility",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG1HZ1ZxR1NoZjU4Vm0tNWNpQ281RjNqTVdYaXVBNHJUb3VZTmM2dktZRFdiNmFhdzRYdWVEWnZsR1RxbmNJSXM4c3VrbU1wTjRCU0lSdzJCbzFIVktuMjVkQnI3T0hiSmFhelQ5WGd4RktkMWxza2p4TlNMazNCWnZFVG5yUE9uN0NJUzJpMnNobmh4R2t4Z2JlSnFqNDNZeHVqSmR3b2ZTTjJYRGhmWmp5cjBWbUU?oc=5",
+   "source": "megaproject.com",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-03T04:05:32Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Government Plans to Restore Long-Steel Production but What About Newcastle Works?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVptZF9ja0daYVZteVl3S09qMGNvNkNVRHNQazlkSTlyUEZobUZEeEMxdEU5ek42YmhOY2xUcHEwLVdldFdnMzlveWNpZ2tvczdBbUc1Nmx4SHgtZGFTeThON2U0UXUzR0xiODlEc25UeVU1LVl4TXNjLXRKMks3bTNqTlEyQ3hDR0FLZnZZT09lVkY0UGc?oc=5",
+   "source": "Newcastillian News",
+   "feed": "gn-en-arcelor",
+   "lang": "en",
+   "date": "2026-12-02T15:56:57Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Energy costs and limited supply supported global rebar prices in November",
+   "link": "https://gmk.center/en/news/energy-costs-and-limited-supply-supported-global-rebar-prices-in-november/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-02T14:32:01Z",
+   "snippet": "In November 2026, the global rebar market showed mixed trends. Chinese producers faced weak seasonal demand, while the rise in prices for European products was driven by higher energy costs, and in the US by limited supply. US. After a stagnant September, the…",
+   "categories": [
+    "staalprijzen"
+   ]
+  },
+  {
+   "title": "Vale expects stable iron ore output in 2027",
+   "link": "https://gmk.center/en/news/vale-expects-stable-iron-ore-output-in-2027/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-02T11:44:46Z",
+   "snippet": "Brazilian mining company Vale expects iron ore output of 325–340 million tonnes in 2027 (including 32–36 million tonnes of pellets and briquettes), which is broadly in line with the expected 2026 figure of around 335 million tonnes (the lower end of the…",
+   "categories": []
+  },
+  {
+   "title": "Swedish government to consider increasing state participation in Stegra",
+   "link": "https://gmk.center/en/news/swedish-government-to-consider-increasing-state-participation-in-stegra/",
+   "source": "GMK Center",
+   "feed": "gmk",
+   "lang": "en",
+   "date": "2026-12-02T10:48:43Z",
+   "snippet": "The Swedish government will study the need to expand state participation in Swedish steel company Stegra (formerly H2 Green Steel), which is building a green steel plant in Boden in the north of the country. This was reported by High North News. To assess the…",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Frankstahl en Vogten Staal nemen metaalhandelaar MCB over",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JmcG5nRG81SzBOMDBzTEJlU1dQbnZBX1F4TFpHa29NbzdSZm80V2NfRTFRTmUtcWNaMFBVNVFCWHVBY3ZCY1N2U1hLNVE1SllQanJMY3BUV1Q3dG9fNktMRDNWbUg0SVZ0ZElSNUF6UWl6anhoY0h4YnJocENtY3ZIVDNxVUMyV3FHbG82UQ?oc=5",
+   "source": "MetaalNieuws",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-12-02T09:29:13Z",
+   "snippet": "",
+   "categories": [
+    "distributie"
+   ]
+  },
+  {
+   "title": "Aandelen APL Apollo stijgen nadat Tata Steel de deal hertekent en zorgen bij beleggers wegneemt",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYmhpTXJwM0paV2N5MDM1NVJnQjZBQmxqOXlmbWZRU0Z5eGF2c1VuSGtTOWRTOWRkSXZzQTNudDZfdi1KRlYybXZfNmV5TGE5Vk00b19EMWtfUzRmajY0OXNiRkRYemg2LUVHWEs3cTBtQlVZalA2by1udklhVjdWQS1YVVNmc2lHa3h6Z1MyU2hFSjRlNmpwS19DM0pHSXJTUEROWFFlZk9RZzJfdWVEaUZkMWlWaUV4YXJ1TGw3cFpKTlliaUVyVjc0MnB3elIxU2NxMk9wdGlMSi1ha0d4V3JRVE1TanpnWnc?oc=5",
+   "source": "MarketScreener Nederland",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-02T04:15:12Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "[SMM Stainless Steel Flash] Taiwan (PoC) distributors follow mills in raising 304/2B sheet prices as coil holds steady",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUXZyd1hEaGF2ZE9VVVBydHB6bW5Idld1R2FORzhrNFZZS2p6U2xRTno4SDY3ek9iMHcwTDZPSVlmbnlYLW54clo1TDg1LWNObTJMQVR3VXRjQThmU2JmM1BIYkU3RXFtN2F4LXZjMHE4anNwT3dMVFVSNEJlUlVZX1JiWTl1TWdIZW1ZbVFNOTFnMm1GRl9HbXc3d3QzYzdnMG1FOWdieHZLbEY3SDhna2FiMWRtZmxPQjI4QU50ZnA2Q0YwMF9GLWV5S20zd1Nkb28wR1pBZGRoUzRQSUd1ZUxSb2hld3BhVk9vX3NHcUx6emR4aWkybGNDdVRXR3FYT20tTGRNUG94OXhrZnVkdWYwVk5uMUE?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-12-02T02:03:00Z",
+   "snippet": "",
+   "categories": [
+    "distributie"
+   ]
+  },
+  {
+   "title": "Het regeringspand heeft zowat een hogere CO2-voetafdruk dan Tata Steel",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdndxNkkyemdoS2dCaE9SWURyM1NEZzJqX2tiWDhqdzhYWXdFZmlNMmJmZ2FGblgtbmRWOW5hN2dCV3ZfdkQwczFYTUFmRGJ5dGtVQzl1MnZsNW1iQXRFVWRrU2JZb3kwTmtKVEhCRlY2YUE5LW1idTBVOEEtZGZhRlU1UllXZmZOQ2FMMi1XREd2dGMyUXpNeXJPNEZvdWJPaXluekROa1MxQ0k?oc=5",
+   "source": "AD.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-01T21:16:30Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Oekraïense staalfabrieken op sterven na dood: “Onbedoeld werkt Europa daaraan mee”",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ1dvRldxejZ6NHJlellMVno4aDVoRGZUVzBoNWtxeHE1bVg4X0JMTndyajFCR3ZpVV8tREhPamFBdkpOczhkN2x0Ql9iVGtfR0lJU0lHRTRaLW5uay1FUGI0b1dfbmFad2pxVjJKUEdUanRkalFiMjJjUmFVOGF3aGtXR1daYjBFQ2hlYzdUVHZwQnhZRmkxV1ZhUVRQX21QVUVTMXdfclZDaG16c28wQkYyMXBQODdMdWFCZklwVWEzVU40cmc?oc=5",
+   "source": "De Standaard",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-12-01T16:59:50Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Tighter import restrictions drive restructuring in European steel distribution",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1RCTmpJN2RITzAzTFBQUnBQYXpURlJJMWtyRFhJNGN5U2dlR3VNWV9ZSV9Yb1M5SkVsM2pHc0xkWnZZd0otZnJvMlo3WjBHUjRkTnhXMzY3STJ4bmNrTVF4TFhRZXVUbThFSGViZUppUzRNM2F0b3N4SzZxOXZveWc0QTAwREVHYTdpd2I0Q0pUQl9vT2ZfYkgySHhMQ0xXeVJF?oc=5",
+   "source": "EUROMETAL",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-12-01T12:43:28Z",
+   "snippet": "",
+   "categories": [
+    "eu",
+    "distributie"
+   ]
+  },
+  {
+   "title": "Tata Steel past deal met APL Apollo Tubes aan na verzet investeerders",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFl6VHI3a1ViZnhURFBwNDU4UlBXV3dvc2tCNFl5STY5LV9ubDNudW1QRHRyOE52WlV5YS1Lam9QSnYyc1JoM05raVhLNFF0SkJsRVFXU3lMQWJrNXBNYWxBc01NTmt0VHplenBBaURWZG5qb1FBaEVtZ1NEYy1UZk8takdpTmROVHhfOFhqNHJoNjdoV3kzSHhqWWZTUDJ1T2J6YWxn?oc=5",
+   "source": "Headliner.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-01T12:33:28Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Tata Steel overweegt gespreide betalingen in deal met APL Apollo Tubes om kritiek van beleggers te sussen",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3FPYjlKQlh2WGxFU0lvMFNQTi1HUmhxajhjUlJ4S1pHcUY3V2M5b0RyNmxabTVjZ1BlQTVvR3RwcnZKTnVndzRqWEZtNi14aHl1VHFBSmM5YldaNkVpeTMzWmx5dDNiNFBKN0MzN3dPZ0lWY1BPVGxwYkZCZUZfeW1Odm5xNy1oaGxDeGJ0ek5kcnY5dlh5dWZ1UUJrdVk2OURPYTNnREdsSTVBbHF5VHc0X0UwUVoyUmFycVJnZm8zNlUtWFJ5LUp3?oc=5",
+   "source": "Headliner.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-12-01T11:33:20Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Voorlopig akkoord breidt CBAM uit naar 417 staal- en aluminiumhoudende producten",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZVM2eV9Kc3FtMmd0al9ELUJ3dUxpbXlnUldZakhaOFVDaXdQNGlTY2o0QW5sanl0Vi1PMjdqWHIzcWxYVHpZMHF2RWVvaUlPRHM2cUxaeG9IbWpNM3ItNW9ZTmE4STBfUS1VY3RvSHNkZUM5ejNzR1VzQzFVQ3FEXzBjQW9PM1kwb08xYmhoVXR1eGRzMV9yVnVsSEo1aTJSdFZYc0dXRFZnRHNCYmNqLWYwck5JZkpib2EtS0NOcnlPb1N1OHow?oc=5",
+   "source": "Industrielinqs",
+   "feed": "gn-nl-cbam",
+   "lang": "nl",
+   "date": "2026-12-01T07:43:24Z",
+   "snippet": "",
+   "categories": [
+    "eu"
+   ]
+  },
+  {
+   "title": "Ministry of the Environment Selects Two Demonstration Projects for High-Grade Steel Scrap Production: Impurity Reduction via Demolition-Site Sorting and Shredder Processing",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNWWNnUEE1cjlNRnRXOXdmSHFxUzJKYmxJbGt5OUtjSnA4Vlo2V2V2Z0JSUklSTWl1X1dGdlF5bHNYSWZ6VWVoLVhBMzJDTDJtd0lvbTloZ3huemY5bGV4X0M3OUs2QlotcmJzTHNMLXN0WTR2RUp6MVp6ZW8zS0pxRmY5cjR3V284NFlXMS1JbDBIcXlaWXRoQllIbUt5SFZLUTNZSjQydExVcnVfZDdPd0NXcTVyT2FBVTNXeF93SGxYTUNES1ZHRDZ6ZEpUdHMxXzdOZzdIUzN4dmZtbk9STUZvTm9vSWJyc2plYVk1cnYtRUhSeTdFcVdQWEdDZGdxUXBQUEQxX1NjNjRGOGdvR1BVMkFTNU5CMkxvdFBnNUlfV0M2aDFz?oc=5",
+   "source": "Circular Economy Hub",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-11-30T06:00:30Z",
+   "snippet": "",
+   "categories": [
+    "schroot"
+   ]
+  },
+  {
+   "title": "APL Apollo Tubes roept bestuursvergadering bijeen na verzet minderheidsaandeelhouders tegen Tata Steel-deal",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOFZKbzZFRFhSVERiU3pid0JjMV9mWXQzaDRjS3JBLU1SYjItY3NtazN5ZUJwc2NwOThfSXNDV1h5OTBmQ1g2WTZ6ZU1JN2JtQnZGcXhMaXlsNzRlNS1tUGZFNzItaEs3VTZsazU5blM0N3ZWX0p2a2hRSVh4Y3J1eFN1VUxQU1NQWUVCNm1OdEJhWFZUYW4xVVpaNHlVUWVPaEk0R1prVm51YVNBVVRlTFZXTjIzY1R4WWwyT0Zpd2FoWFMtOFhxVHQ5Q09tNUNzQ01uYnBhZWVIdXlsWjdEdjk0QQ?oc=5",
+   "source": "Headliner.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-30T01:47:24Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "De rechtszaak tegen Tata Steel uitgelegd, justitie ging ver",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVzVqQ2NFWWFlelp4Rko5MkRXSmIwZHBwSk1kZmxjSmt0OVlzQl9WV2JUN21qTnhPUjNEalVUcnZPT284UXpjZkJabzFTZXRIX0NVTWJGcmVTOUpDbVpXSi1md1Y4TjhPR1hCcUdwaUlxUHc2MHM4SF93OENzQ0dEMXZXUFdPMVlqdnRqUzFFYjFpWFNKOTU5UElhdW8?oc=5",
+   "source": "NH Nieuws",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-29T00:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Tata Steel ontslaat zeven werknemers om verzwegen bijbanen",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1NmS0t0OERSMkVFZkhfUFdlZlR1R0YwSFZhSGNhdzdVUmJ3SEVnV3dYdEFOYUVVb1pteWdLUFdlTHdFZEpoa3E2V3RYbjNscUpLNGR1TW1jNXlQV05Rc3NHM2g2OVRFc1Jld1ZoZ2UzY0hpcUNSaDBDNjdIYi1tNzd6UmNOWVJabTd6Q3VYd1ZoeHNLa3pUcFBPMlI?oc=5",
+   "source": "IJmuidensdagblad.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-28T09:10:50Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "EU Steel Distribution: Price expectations strengthen as distributors remain cautious about demand recovery",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdNYkxEX0hUeVVnU2R4SUN6UjVDT2dqVlNCSVVfZUZxelJaQVh3LVdZZjB0bU9YMGVNaEVzNmdjR19LSzBjWFFxaHJQek8wMk9GZWlSRnZSbDZkRVlhR0o1Wi05ZnNhVm5HVlFJeFRaMnJTTlcyclNtdkhuakt4SmFqeVAyYmcxMUVjaS1BdXVWbjE1eVhVYU05a3dOZXo2OURneVFGUENORW1LQ3ZaemIxZ1BBNkxiQkhlT3d3Uk5VdU1sbTQ0?oc=5",
+   "source": "EUROMETAL",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-11-27T17:01:41Z",
+   "snippet": "",
+   "categories": [
+    "eu",
+    "distributie"
+   ]
+  },
+  {
+   "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+   "source": "Shanghai Metals Market",
+   "feed": "gn-en-scrap",
+   "lang": "en",
+   "date": "2026-11-27T14:49:55Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Wat Nvidia, Adyen en Tata Steel ons duidelijk maken over goed bestuur",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFF2V2FrVmJEaUpBMzNWLUdlM3pGTHhwRFNGU1UxVW9OVnk1T3VCRzdKLXZ5NW91UWkxYWVrdVRRVmh5YkdmZVR1bmVjcXMydWJ1b3dhMDhUNm9SVGVFazZGYl9Td1hqU19BeERMa3FNYmxFLUN0aU9WVHNvOHk0TGZPSWhaNW9lR1R4TFVwRm82QnJPcnZDQUdRelg1c29abEVxMHhLSXk5WG8?oc=5",
+   "source": "BusinessWise",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-27T13:10:38Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Werknemers Tata Steel meldden zich ziek en gingen stiekem werken voor bedrijf van collega, op Tata-terrein",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmtRdkxSTjZVbnczYzkzUlJRTTVxMWhYOGEwTmlRX1gySGZWMjEyZjFlal9LYjNWYmUydmJFbE1HaGhhdWZoOVVHYlEyT3I0M1JXSXl1SWhIbm9maW8ycVVRNmVCcFU5S1hZSHFJRUk3VDBHR2h3bDRfemJweTJraW9VSkxDN3FtWmUzT2x4MFRMM0twdEhvTFBKaDJEWW5SZloyTXF0Q0tlX09ZRm1QbUFkLU52QWxfcEdJTjhlci16b1V6WGNOcWJoTHQ3ZWwzVjhvbVRuS0l2eFRwZlM5ZkpMM2JuQWZ0YWJqYw?oc=5",
+   "source": "De Telegraaf",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-27T10:50:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Tata Steel ontdekt ‘jarenlange wanpraktijk’ op eigen werkvloer: meerdere werknemers op staande voet ontslagen",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb01JRDc1Ty1uVERPejdWTzBQX0RTeklqWFVmTVVvQnlmOFZRdEhJbGFpcEZ6TTU0RWVxV3VpY2pNa04xd3Q0OG1HakE2cWhGVGx1bHFGc2EyNGRjcjdRSDFoR1lfOF9lVEJTSFVXZVJaTHpnUDZLTXdXR2Y3WnM1aTJETVNJWDNOcWtyN1ZMSWFSVDhQbWd6M1BCdVdYSktzMkY5alpRS2JER2NJNlVONXQ2TFVYUzBqX0JNeGZtLUdWMzhkVWgtazQyZzlMLWNQc0haYm01c19hQlk?oc=5",
+   "source": "AD.nl",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-27T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Zeven medewerkers Tata Steel ontslagen na misbruik ziekmeldingen",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVmRWQ3UXBaSlFoMnlpdmNDMXgyalB4bVNKeTN6Y0xGUmxkM2ZNN2N4VGdjdHpvUFZRbDQwckpOUV9nNVZpZVNDMjVnTEgwYWczT3lwR1c2VlotcnRhQzJVZGMwemZYU0VJUFpCZG44cXBWU2U2Wmp6QU9ibmtNYlpJclNGcThkaVQ1ako5ZHFRSmprMmZZTlptaU11STJxMTEtSA?oc=5",
+   "source": "NH Nieuws",
+   "feed": "gn-nl-tata",
+   "lang": "nl",
+   "date": "2026-11-26T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Staalslak niet meer nodig in de weg, GP Groot ontwikkelt sterk alternatief",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdDN6dll6WVdwUVdCclBPRF9lcGNINU15VHVxZGU1d0ZMam1tLTVqdEFINVZVTW45c3VyTzJ6QUEzWjQtQ01Pc3ZuMUNldXpWa2JnM2JWdTU0cnZjSTdSRHQxVWtNUFJTVy1kbktOM2J5c091ZXZneEpyOFEwcDhyZHZKUUo5azJwQWMtcjFkUW9zcXZiUU1FWmpveEZxcmtqTEdxY1JxRHdyRnY0NE1aczJQMFJZQ1FRcXlORHdaU0FWSnJnMmxJSUtwQVYzVk1QSFNJag?oc=5",
+   "source": "Noordhollands Dagblad",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-25T17:17:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Steel distributors say they’re being left behind on tariff rebates",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0F2MWQzRzhoN2VBNGRld1AtUGFVdVpYVldRVnlXWk02WF9VeTc2OEs1WV9TdG5hQTVMUGhnRkNwb3dfV3l3bXN4Z3JlVVpJbXFuWDdrTWZuZ05YeTRRQUt5OFk2cVdoYkJRQml0R3FKSTdfWUtFbGJHQ1NBVkFqMEVyUE1KOWVrSldKVklEVnpHdUtlNkZ3?oc=5",
+   "source": "The Globe and Mail",
+   "feed": "gn-en-distribution",
+   "lang": "en",
+   "date": "2026-11-25T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "eu",
+    "distributie"
+   ]
+  },
+  {
+   "title": "Aperam in Genk wint Quality for Growth Award met innovatieproject 'Van staal naar Smart Industry'",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1FqdkhndFBKQnU1ZktGaG1UZjUwT1U1UVRZUGJtZDBWdXdGdkZlSnl5ZFJ1cGhDOUk0bGZNdEhXSWRJZF9DSjU1RHlZaUJsNHlrYUl0ckEzdWtVeVVKVWY1VnBrU2d5eDhWZTVUc0RKQURxQVpCMDVUNXAzcl9ZQkJwMTBoaTh3bFlMU1IwZi1yT0kzTF80S0NoaEZ6a2VUZFRfWnBRSE9JRHU2Qy1Mdk0tZTVURThWRFg4RlJqTXZONUIxTHVV?oc=5",
+   "source": "TV Limburg",
+   "feed": "gn-nl-aperam",
+   "lang": "nl",
+   "date": "2026-11-24T16:03:52Z",
+   "snippet": "",
+   "categories": [
+    "aperam"
+   ]
+  },
+  {
+   "title": "thyssenkrupp start aanbesteding voor waterstoflevering aan staalfabriek Duisburg",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQendhS216aGMyalJULW53MC1fWlM5UG1sS2lDWWZncFJhZlJvV1I1cEZuS19WdXhjcFUwbkNKN3ZoQjJnbm5mOE82YzV0MG95eF8xSUJfX0ozR09maXVZZm4zemlQYjhtNERHaWljU0N5VU1lX25xUzAteUhEbllJOVFUOHhGaXE4X24tRzdDU2lQNk9PaFRLVjNOaVBmakh3SDUxM09FYTJJM2cyS0lIRmlsaFh3RVZrdmRGb3Zha0tUYW5mQjBhUw?oc=5",
+   "source": "Industrielinqs",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-24T08:00:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Telefoons getapt en netwerk gehackt in onderzoek naar Tata Steel",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmhwd1Z4M0QtVnZ6MjJsbTBnQjlnelV4UGZxSjhUN0dfeVVueWtpTXlLY1Z2dGowd2sxZEFfcTZ6VDFXMDNQbFUtTC1pT01ySHRnX0QxTG9ENE1YSjhicjhwa2dGSVZMbXRaVHNHblVFSy1jWTlVQ3VGRXFPdGcxT1pGZVJ5Y3BVR2F1ZnJDdEZiRFdWLXg0TFZDUExzUGNSNmZwT3Q2RWdmanYyZkNXaG5raWdSX0lQeHc?oc=5",
+   "source": "Industrielinqs",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-20T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Daan Dekker interviewt Roel Berghuis over nieuw boek Rooie Roel - Groen Staal in Bibliotheek IJmuiden",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb281R0JmQklpMzZrc2dWeWRkMmt6TDQ4SkxxMmZVdFpkMUJMdThSNG9pNXBPUzVlRVRDSFNodDNPNXFQbEgybmtpelJpR0ZaSFdFVUlwT0V5WkRyNVBHNVhiYW5aX0d2dzd5R2xYOU1ZUGtQMDg4RzNNMnNHdXVsT1ZSV0RiRXNfb1lXTFRCU1BQTTRSdjl2MUs2N3NEUTFsRG1KY2dpcm9FOTRTNHR6RmJMc0R2V2VyME0zdUxnMA?oc=5",
+   "source": "Jutter | Hofgeest",
+   "feed": "gn-nl-groen",
+   "lang": "nl",
+   "date": "2026-11-18T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Aperam schetst verdubbeling resultaat met marktbescherming",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXVsUzJKZE04ZzhJMldNb0FEdXNTbkRxLXpub2pEWmVsV2tKWWhuX0FnT2wyMWJJY3dUNWVDUWVlenA5VmQ4VkN4VjRiVDBUaGxRdE5ZNmx1VVMzM0xtdURrUlpib3hLcWs4TWlWZWE0akU3LVg1UDB6RmhVRGkyOGkxOHczQkFWUDhZVDlWVHhFQkRHZ1FzeFRLdlI4aHRrb0dV?oc=5",
+   "source": "Beleggen.nl",
+   "feed": "gn-nl-aperam",
+   "lang": "nl",
+   "date": "2026-11-18T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "aperam",
+    "eu"
+   ]
+  },
+  {
+   "title": "Aperam overlegt met Frankrijk over legeringen voor luchtvaart en defensie, aldus topman",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYURMeHVqNVZFUnQxSWtBbG90NkMtN1hRSnV6M2haRGJIeWZzaFpweVByMUttMGs4QmhtTWZ5QTZHRGhTalVxNFlEWUgtWTZuaHZqRWpkNTczS0ZrbWx5ZlRkZG9kbTJ1OW9RZjVLRXlnZWpBcTgxbU9oT09xb2ZqWi1sRjltbWRqR1FTTTZqc3JQQ0lXZWIxSVBpeDJVUHNLUTlVd211UlJhLXJMZ1pmUEl3OC04SjJXakFaUjY5aTdnVnJUSEZmSWVqYlVHMHN1aUtGTW9ZZ01VaTJBWlE?oc=5",
+   "source": "MarketScreener Nederland",
+   "feed": "gn-nl-aperam",
+   "lang": "nl",
+   "date": "2026-11-18T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "aperam"
+   ]
+  },
+  {
+   "title": "Miljarden voor Tata Steel: nieuw boek vertelt het verhaal achter groen staal",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFpXYUh4T2ZGbDVfcjJuSmZjZHZUOGxaUno0SV93Y2NNQmYzWXdaZzcwU1RrdGxPR1RZRTMzWWgyZ0xia1p2MU1mM01ONklvaXM5VTBSaTNvOTEyVFZZd1U4MkxjaHgyOGpNV2VCOGliR3R4Wjk2WEk1LS01ZDNNaThSaG4ydUE5UllEN3ZsOVRCMndkLVBXNk9WQUtIc0VhU3ZhMjNqSXZ3Rmh3QnVQNA?oc=5",
+   "source": "Duurzaam Ondernemen",
+   "feed": "gn-nl-groen",
+   "lang": "nl",
+   "date": "2026-11-17T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Europese staalprijzen stijgen door importbeperkingen",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWl6YnZrTlZLLWlVTHBxZWxfNE11TGFpdlRla0ZzeEhyaGJKYVdNcTZYWXhWd0lwUUp2MkJHNzN2RzhidGc1WldNeE5KV2tFSzFNZU1ZU3VHb3ZpVVVEOUxBbms3c1huMGpHd1BJS2FxS2NsMWxoUHJPM1YxOEpCcF9BMnVLUjNE?oc=5",
+   "source": "MetaalNieuws",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-17T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "staalprijzen",
+    "eu"
+   ]
+  },
+  {
+   "title": "Een gigantische walvis of eenvoudig fietsenrek: wie iets van staal wil laten maken, kan bij dit bedrijf terecht",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONnktcG95TzBaaTdrbkN4UVhJXzdyZlB5dGQwaEdVOHMycG9nNTB4ek0tWGxzUTlwNHo0ZUhEdDk3WUdYaXMtem9kSXdYU1B2SHVPeGNnWU9kUi1yeF9ET25ua2FNTFo0Mnl3cEJab3FWeEhyajhWY3YwYklVWnFrcVRTZnhJVDdKMjZNbnktSHlYNXdESGhERS1NWUQ5U01OTnhvcnFibTVtcjlUek9LbE55LVlEX1dkNGk4SHlCeVdJR0R3UkhaNjBrN0x0TmhlWFdCaF9MNkNDck5ERm9RMVotX0hFS2d6dkE?oc=5",
+   "source": "de Volkskrant",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-16T08:00:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Staalproducent Feralpi pleit voor groen offensief in EU",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTnNWclhZc2tsdjJyT3YtaWRqZEZSR1B5YkgxczdFQURJaU5iRFZtMGxWQmh6d3hOd2pETjQ4VDZfVWZoX3BpM1EwTEdNY1VVLVE3MFFrOXRwcU9yS2k0ZFJqV3ZXamdCRVZjRHVyVm00UVlCWTczY3lGbEpkdU1wVWRwQzl6ZXVEcU1wcEVaV0piZkRlb09DLVdnc2FyZE1WajFKV1ZTRE1ESEs3ZkZ6cWxYQ3dpdGdoU0lxdXhsWVpuRDlTWC13NEhOM1RUclBmVVItbk5teWQwbXF1Ql9OZEVlcHI1SjRPUVVNQzN6b2pkcEEwZ0EwdHl4aV9SbFRDc3l5NVF3?oc=5",
+   "source": "Change Inc.",
+   "feed": "gn-nl-groen",
+   "lang": "nl",
+   "date": "2026-11-10T08:00:00Z",
+   "snippet": "",
+   "categories": []
+  },
+  {
+   "title": "Hoe is het om in de schaduw van Tata Steel te wonen? Fotograaf Harm van de Poel legt het vast in ‘Black Snow’",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdUQyZjI0V1M0MkFpWGpLZnViT3BCZWt2cUFNVnNFdWI4dW4tbnNmQkc3RzV4R0RhS1pfelk5WGxyNnh3MThSbDNPWHhnbWVQM3d1c3c5N0piWTNscHBxc1A5TGhxMlM1d3FEUEN6Mm5yb21hRDFJeUVERHVvek9YdmRlbUhfdWFIUm1GaVJmZ0NFWWFIZVN2UFotb3ZvSUxPSlVPYlQ2MV9uYVhfR3BkV1dzWU1IVHZmc3hsbmE5MEhKRGZLZVNCbXJ0OUc4dmI4ekFucDVER1JJTFB6bEk1M0Ftejk?oc=5",
+   "source": "Rodi.nl",
+   "feed": "gn-nl-staal",
+   "lang": "nl",
+   "date": "2026-11-10T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "tata"
+   ]
+  },
+  {
+   "title": "Aperam: nog kopen ondanks een futloos kwartaal?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVNaUFFKazFJVzJqZXBEY29nUzk4QkxQckgzaVROVXFuWlA2UjNFS1VOc0ZYZGZrdGxXX1dGZEhYMVhybld5SlVnaVpjc0VuZnBpcjJOU09zaVU4TUs1anFOel9XaDNKQnhiZURqVk1GQ05hc1dIMUh1Q2RrVTF1T3NSX3VKbnl6eEhYdWozb0Q0Ym9LeXhuaS1oTG0yNG92?oc=5",
+   "source": "Testaankoop",
+   "feed": "gn-nl-aperam",
+   "lang": "nl",
+   "date": "2026-11-10T08:00:00Z",
+   "snippet": "",
+   "categories": [
+    "aperam"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+  "proxy": "https://allorigins.hexlet.app/raw?url=",
+  "maxAgeDays": 30,
+  "sources": [
+    {
+      "id": "gn-nl-tata",
+      "name": "Google Nieuws",
+      "lang": "nl",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=%22Tata%20Steel%22%20when%3A14d&hl=nl&gl=NL&ceid=NL:nl"
+    },
+    {
+      "id": "gn-nl-groen",
+      "name": "Google Nieuws",
+      "lang": "nl",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=%22groen%20staal%22%20when%3A30d&hl=nl&gl=NL&ceid=NL:nl"
+    },
+    {
+      "id": "gn-nl-staal",
+      "name": "Google Nieuws",
+      "lang": "nl",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=staalindustrie%20OR%20staalprijzen%20OR%20staalprijs%20OR%20staalmarkt%20OR%20staalhandel%20OR%20%22Europese%20staalindustrie%22%20when%3A30d&hl=nl&gl=NL&ceid=NL:nl"
+    },
+    {
+      "id": "gn-nl-aperam",
+      "name": "Google Nieuws",
+      "lang": "nl",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=Aperam%20when%3A30d&hl=nl&gl=NL&ceid=NL:nl"
+    },
+    {
+      "id": "gn-nl-cbam",
+      "name": "Google Nieuws",
+      "lang": "nl",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=(CBAM%20OR%20%22koolstofgrenstaks%22%20OR%20%22CO2-heffing%20aan%20de%20grens%22)%20(staal%20OR%20staalproducten)%20when%3A30d&hl=nl&gl=NL&ceid=NL:nl"
+    },
+    {
+      "id": "gn-en-prices",
+      "name": "Google News",
+      "lang": "en",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=%22steel%20prices%22%20when%3A7d&hl=en&gl=US&ceid=US:en"
+    },
+    {
+      "id": "gn-en-scrap",
+      "name": "Google News",
+      "lang": "en",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=(%22steel%20scrap%22%20OR%20%22ferrous%20scrap%22)%20(price%20OR%20prices%20OR%20market%20OR%20export)%20when%3A14d&hl=en&gl=US&ceid=US:en"
+    },
+    {
+      "id": "gn-en-eu",
+      "name": "Google News",
+      "lang": "en",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=(%22EU%20steel%22%20OR%20%22European%20steel%22%20OR%20%22steel%20safeguard%22)%20when%3A7d&hl=en&gl=US&ceid=US:en"
+    },
+    {
+      "id": "gn-en-arcelor",
+      "name": "Google News",
+      "lang": "en",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=ArcelorMittal%20(steel%20OR%20plant%20OR%20production%20OR%20Europe)%20when%3A7d&hl=en&gl=US&ceid=US:en"
+    },
+    {
+      "id": "gn-en-distribution",
+      "name": "Google News",
+      "lang": "en",
+      "google": true,
+      "url": "https://news.google.com/rss/search?q=(%22steel%20distribution%22%20OR%20%22metal%20distribution%22%20OR%20%22steel%20service%20center%22)%20when%3A30d&hl=en&gl=US&ceid=US:en"
+    },
+    {
+      "id": "eurometal",
+      "name": "EUROMETAL",
+      "lang": "en",
+      "google": false,
+      "url": "https://www.eurometal.net/feed/"
+    },
+    {
+      "id": "gmk",
+      "name": "GMK Center",
+      "lang": "en",
+      "google": false,
+      "url": "https://gmk.center/en/feed/"
+    },
+    {
+      "id": "industrielinqs",
+      "name": "Industrielinqs",
+      "lang": "nl",
+      "google": false,
+      "url": "https://www.industrielinqs.nl/feed/"
+    },
+    {
+      "id": "metaalnieuws",
+      "name": "MetaalNieuws",
+      "lang": "nl",
+      "google": false,
+      "url": "https://www.metaalnieuws.nl/feed/"
+    },
+    {
+      "id": "metaalmagazine",
+      "name": "Metaal Magazine",
+      "lang": "nl",
+      "google": false,
+      "url": "https://www.metaalmagazine.nl/feed/"
+    }
+  ],
+  "categories": [
+    {
+      "id": "staalprijzen",
+      "label": "Staalprijzen",
+      "keywords": [
+        "staalprijs",
+        "staalprijzen",
+        "steel price",
+        "steel prices",
+        "hrc price",
+        "hrc prices",
+        "rebar price",
+        "rebar prices",
+        "coil price",
+        "coil prices",
+        "plate prices",
+        "slab prices",
+        "billet prices",
+        "billet price",
+        "pricing power",
+        "price increase",
+        "price increases",
+        "prices rise",
+        "prices rose",
+        "prices fall",
+        "prices fell",
+        "prices hold",
+        "prices remain",
+        "prijzen stijgen",
+        "prijzen dalen",
+        "prijsstijging",
+        "€/t",
+        "$/t",
+        "per tonne",
+        "per ton",
+        "bar prices",
+        "prices flat"
+      ]
+    },
+    {
+      "id": "arcelormittal",
+      "label": "ArcelorMittal",
+      "keywords": [
+        "arcelormittal",
+        "arcelor mittal"
+      ]
+    },
+    {
+      "id": "tata",
+      "label": "Tata Steel IJmuiden",
+      "keywords": [
+        "tata steel",
+        "ijmuiden",
+        "groen staal",
+        "groene staal",
+        "green steel",
+        "heracless",
+        "wijk aan zee",
+        "ijmond"
+      ]
+    },
+    {
+      "id": "aperam",
+      "label": "Aperam",
+      "keywords": [
+        "aperam"
+      ]
+    },
+    {
+      "id": "eu",
+      "label": "EU & CBAM",
+      "keywords": [
+        "cbam",
+        "carbon border",
+        "koolstofgrenstaks",
+        "co2-heffing",
+        "co2-grenstaks",
+        "grenstaks",
+        "safeguard",
+        "import restriction",
+        "import restrictions",
+        "importbeperking",
+        "importbeperkingen",
+        "invoerheffing",
+        "tariff",
+        "tariffs",
+        "quota",
+        "quotas",
+        "quotum",
+        "anti-dumping",
+        "antidumping",
+        "eurometal",
+        "eurofer",
+        "european commission",
+        "europese commissie",
+        "trade defence",
+        "protective measures",
+        "protectionism",
+        "marktbescherming",
+        "market protection",
+        "eu steel",
+        "european steel",
+        "europese staal",
+        "duties"
+      ]
+    },
+    {
+      "id": "schroot",
+      "label": "Schroot",
+      "keywords": [
+        "scrap",
+        "schroot",
+        "oud ijzer",
+        "ferrous"
+      ]
+    },
+    {
+      "id": "distributie",
+      "label": "Metaaldistributie",
+      "keywords": [
+        "distribution",
+        "distributor",
+        "distributors",
+        "distributie",
+        "service center",
+        "service centre",
+        "staalhandel",
+        "metaalhandel",
+        "metaalhandelaar",
+        "staalhandelaar",
+        "mcb",
+        "frankstahl",
+        "vogten"
+      ]
+    }
+  ],
+  "steelPattern": "\\b(steels?|steelmak\\w*|steelwork\\w*|steelmill\\w*|stegra|staal\\w*|h[ée]racless|arcelormittal|aperam|hrc|hot[- ]rolled|rebar|cold[- ]rolled|galvanis\\w*|stainless|roestvast\\w*|ferrous scrap|ijzererts|iron ore|pig iron|ruwijzer|billets?|slabs?|blast furnace|hoogoven\\w*|eaf)\\b",
+  "noisePattern": "(chess|schaak|blitz|toernooi|tournament|\\b(roon|ede|noah|jasper|tom|bar)\\s+staal\\b|net worth|britannica|designated person|share transactions|notification of|employee count|headcount|futures (margins|volume|open interest|option)|option settlements|stockholder (suit|challenge|proposals|meeting|derivative)|sponsored|partner(s)?\\b.*\\bcontent|branded content|koopkans|koersdoel|share price|stock price|stock quote|share transaction|shares? (slip|slips|rebound|surge|surges|rally|slide)|fair value|p/e|p/b|beursupdate|beursblik|zacks|jefferies|analysts?|conviction pick|upgraded to|downgraded|general counsel|legal counsel|athlete of the week|seasonal returns|low-pbr|bottom-fishing|goldman threshold|market to reach|stock looks|competitors 20\\d\\d|earnings call|dividend|marketbeat|stock titan|univest|invest in|🔴|\\bpaard\\b)",
+  "blockedSourcesPattern": "vietnam\\.vn|openpr|univest|stock titan|marketbeat|britannica"
+}
